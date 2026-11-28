@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-27T20:41:07+00:00",
+  "generated_at": "2026-11-28T19:32:53+00:00",
   "league_id": "1394777298468618240",
   "season": "2026",
   "week": 12,
@@ -16,7 +16,7 @@
         "name": "Brock Purdy",
         "position": "QB",
         "team": "SF",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "points_last_week": 28.2
       },
       {
@@ -32,7 +32,7 @@
         "name": "Bhayshul Tuten",
         "position": "RB",
         "team": "JAX",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "points_last_week": 8.3
       },
       {
@@ -64,7 +64,7 @@
         "name": "Derrick Henry",
         "position": "RB",
         "team": "BAL",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "points_last_week": 19.1
       },
       {
@@ -106,7 +106,7 @@
         "name": "Brock Purdy",
         "position": "QB",
         "team": "SF",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "points_last_week": 28.2
       },
       {
@@ -122,7 +122,7 @@
         "name": "Derrick Henry",
         "position": "RB",
         "team": "BAL",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "points_last_week": 19.1
       },
       {
@@ -170,7 +170,7 @@
         "name": "Bhayshul Tuten",
         "position": "RB",
         "team": "JAX",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "points_last_week": 8.3
       },
       {
@@ -186,7 +186,7 @@
         "name": "Woody Marks",
         "position": "RB",
         "team": "HOU",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "points_last_week": 0.0
       },
       {
@@ -231,7 +231,7 @@
         "injury_status": "IR"
       }
     ],
-    "points_this_week": 32.6
+    "points_this_week": 45.2
   },
   "opponent": {
     "roster_id": 1,
@@ -277,7 +277,7 @@
         "name": "Tetairoa McMillan",
         "position": "WR",
         "team": "CAR",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "points_last_week": 19.1
       },
       {
@@ -285,7 +285,7 @@
         "name": "Isaiah Likely",
         "position": "TE",
         "team": "NYG",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "points_last_week": 4.5
       },
       {
@@ -343,7 +343,7 @@
         "name": "Tetairoa McMillan",
         "position": "WR",
         "team": "CAR",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "points_last_week": 19.1
       },
       {
@@ -415,7 +415,7 @@
         "name": "Isaiah Likely",
         "position": "TE",
         "team": "NYG",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "points_last_week": 4.5
       },
       {
@@ -444,17 +444,17 @@
       }
     ],
     "injured_reserve": [],
-    "points_this_week": 137.52
+    "points_this_week": 139.52
   },
   "free_agents_total": 3079,
   "trending_free_agents": [
     {
-      "player_id": "CLE",
-      "name": "Cleveland Browns",
-      "position": "DEF",
-      "team": "CLE",
+      "player_id": "11631",
+      "name": "Brian Thomas Jr.",
+      "position": "WR",
+      "team": "JAX",
       "injury_status": null,
-      "adds_48h": 317555
+      "adds_48h": 440355
     },
     {
       "player_id": "13322",
@@ -462,63 +462,7 @@
       "position": "TE",
       "team": "CHI",
       "injury_status": null,
-      "adds_48h": 242305
-    },
-    {
-      "player_id": "5995",
-      "name": "Justice Hill",
-      "position": "RB",
-      "team": "BAL",
-      "injury_status": null,
-      "adds_48h": 232677
-    },
-    {
-      "player_id": "NE",
-      "name": "New England Patriots",
-      "position": "DEF",
-      "team": "NE",
-      "injury_status": null,
-      "adds_48h": 223958
-    },
-    {
-      "player_id": "11631",
-      "name": "Brian Thomas Jr.",
-      "position": "WR",
-      "team": "JAX",
-      "injury_status": null,
-      "adds_48h": 209500
-    },
-    {
-      "player_id": "12540",
-      "name": "Chimere Dike",
-      "position": "WR",
-      "team": "TEN",
-      "injury_status": null,
-      "adds_48h": 205713
-    },
-    {
-      "player_id": "1373",
-      "name": "Geno Smith",
-      "position": "QB",
-      "team": "NYJ",
-      "injury_status": null,
-      "adds_48h": 200356
-    },
-    {
-      "player_id": "4147",
-      "name": "Samaje Perine",
-      "position": "RB",
-      "team": "CIN",
-      "injury_status": null,
-      "adds_48h": 187508
-    },
-    {
-      "player_id": "11557",
-      "name": "Joe Milton",
-      "position": "QB",
-      "team": "PHI",
-      "injury_status": null,
-      "adds_48h": 184308
+      "adds_48h": 374360
     },
     {
       "player_id": "13394",
@@ -526,55 +470,47 @@
       "position": "WR",
       "team": "JAX",
       "injury_status": null,
-      "adds_48h": 181386
+      "adds_48h": 335538
     },
     {
-      "player_id": "NYG",
-      "name": "New York Giants",
-      "position": "DEF",
-      "team": "NYG",
-      "injury_status": null,
-      "adds_48h": 169648
-    },
-    {
-      "player_id": "5947",
-      "name": "Jakobi Meyers",
-      "position": "WR",
-      "team": "JAX",
-      "injury_status": "Questionable",
-      "adds_48h": 168486
-    },
-    {
-      "player_id": "4066",
-      "name": "Evan Engram",
-      "position": "TE",
-      "team": "DEN",
-      "injury_status": null,
-      "adds_48h": 164272
-    },
-    {
-      "player_id": "13269",
-      "name": "Fernando Mendoza",
+      "player_id": "12773",
+      "name": "DJ Uiagalelei",
       "position": "QB",
-      "team": "LV",
+      "team": "LAC",
       "injury_status": null,
-      "adds_48h": 143952
+      "adds_48h": 328095
     },
     {
-      "player_id": "13317",
-      "name": "Ted Hurst III",
+      "player_id": "11557",
+      "name": "Joe Milton",
+      "position": "QB",
+      "team": "PHI",
+      "injury_status": null,
+      "adds_48h": 227560
+    },
+    {
+      "player_id": "1373",
+      "name": "Geno Smith",
+      "position": "QB",
+      "team": "NYJ",
+      "injury_status": null,
+      "adds_48h": 220432
+    },
+    {
+      "player_id": "12540",
+      "name": "Chimere Dike",
       "position": "WR",
-      "team": "TB",
+      "team": "TEN",
       "injury_status": null,
-      "adds_48h": 124272
+      "adds_48h": 119358
     },
     {
-      "player_id": "2505",
-      "name": "Darren Waller",
-      "position": "TE",
-      "team": "CAR",
-      "injury_status": "Questionable",
-      "adds_48h": 104499
+      "player_id": "NE",
+      "name": "New England Patriots",
+      "position": "DEF",
+      "team": "NE",
+      "injury_status": null,
+      "adds_48h": 115990
     },
     {
       "player_id": "11565",
@@ -582,15 +518,39 @@
       "position": "QB",
       "team": "NYG",
       "injury_status": null,
-      "adds_48h": 96927
+      "adds_48h": 111228
     },
     {
-      "player_id": "5119",
-      "name": "Jason Sanders",
-      "position": "K",
-      "team": "NYJ",
+      "player_id": "13269",
+      "name": "Fernando Mendoza",
+      "position": "QB",
+      "team": "LV",
       "injury_status": null,
-      "adds_48h": 94820
+      "adds_48h": 102584
+    },
+    {
+      "player_id": "4147",
+      "name": "Samaje Perine",
+      "position": "RB",
+      "team": "CIN",
+      "injury_status": null,
+      "adds_48h": 89248
+    },
+    {
+      "player_id": "4066",
+      "name": "Evan Engram",
+      "position": "TE",
+      "team": "DEN",
+      "injury_status": null,
+      "adds_48h": 89056
+    },
+    {
+      "player_id": "5995",
+      "name": "Justice Hill",
+      "position": "RB",
+      "team": "BAL",
+      "injury_status": null,
+      "adds_48h": 82701
     },
     {
       "player_id": "12496",
@@ -598,23 +558,47 @@
       "position": "WR",
       "team": "MIN",
       "injury_status": null,
-      "adds_48h": 91986
+      "adds_48h": 76554
     },
     {
-      "player_id": "4972",
-      "name": "Mason Rudolph",
-      "position": "QB",
-      "team": "PIT",
+      "player_id": "CLE",
+      "name": "Cleveland Browns",
+      "position": "DEF",
+      "team": "CLE",
       "injury_status": null,
-      "adds_48h": 80248
+      "adds_48h": 76475
     },
     {
-      "player_id": "6650",
-      "name": "Chase McLaughlin",
-      "position": "K",
+      "player_id": "2505",
+      "name": "Darren Waller",
+      "position": "TE",
+      "team": "CAR",
+      "injury_status": null,
+      "adds_48h": 66105
+    },
+    {
+      "player_id": "7527",
+      "name": "Mac Jones",
+      "position": "QB",
+      "team": "SF",
+      "injury_status": null,
+      "adds_48h": 51494
+    },
+    {
+      "player_id": "13317",
+      "name": "Ted Hurst III",
+      "position": "WR",
       "team": "TB",
       "injury_status": null,
-      "adds_48h": 72328
+      "adds_48h": 51252
+    },
+    {
+      "player_id": "11625",
+      "name": "Adonai Mitchell",
+      "position": "WR",
+      "team": "NYJ",
+      "injury_status": null,
+      "adds_48h": 42144
     },
     {
       "player_id": "4177",
@@ -622,7 +606,15 @@
       "position": "WR",
       "team": "NE",
       "injury_status": null,
-      "adds_48h": 64062
+      "adds_48h": 41499
+    },
+    {
+      "player_id": "5119",
+      "name": "Jason Sanders",
+      "position": "K",
+      "team": "NYJ",
+      "injury_status": null,
+      "adds_48h": 41435
     },
     {
       "player_id": "13296",
@@ -630,15 +622,7 @@
       "position": "WR",
       "team": "MIA",
       "injury_status": null,
-      "adds_48h": 59248
-    },
-    {
-      "player_id": "3271",
-      "name": "Tyler Higbee",
-      "position": "TE",
-      "team": "LAR",
-      "injury_status": "Out",
-      "adds_48h": 59202
+      "adds_48h": 38232
     },
     {
       "player_id": "12491",
@@ -646,10 +630,84 @@
       "position": "RB",
       "team": "NE",
       "injury_status": null,
-      "adds_48h": 57150
+      "adds_48h": 35502
+    },
+    {
+      "player_id": "6130",
+      "name": "Devin Singletary",
+      "position": "RB",
+      "team": "NYG",
+      "injury_status": null,
+      "adds_48h": 32499
+    },
+    {
+      "player_id": "6650",
+      "name": "Chase McLaughlin",
+      "position": "K",
+      "team": "TB",
+      "injury_status": null,
+      "adds_48h": 31368
     }
   ],
   "transactions": [
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "created": "2026-11-27T21:00:33.889000+00:00",
+      "teams": [
+        "I didn’t hear the bell"
+      ],
+      "adds": [
+        {
+          "player_id": "5947",
+          "name": "Jakobi Meyers",
+          "position": "WR",
+          "team": "JAX",
+          "injury_status": null,
+          "to": "I didn’t hear the bell"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "11631",
+          "name": "Brian Thomas Jr.",
+          "position": "WR",
+          "team": "JAX",
+          "injury_status": null,
+          "from": "I didn’t hear the bell"
+        }
+      ],
+      "waiver_bid": null
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "created": "2026-11-27T20:59:31.529000+00:00",
+      "teams": [
+        "I didn’t hear the bell"
+      ],
+      "adds": [
+        {
+          "player_id": "11631",
+          "name": "Brian Thomas Jr.",
+          "position": "WR",
+          "team": "JAX",
+          "injury_status": null,
+          "to": "I didn’t hear the bell"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "13346",
+          "name": "Denzel Boston",
+          "position": "WR",
+          "team": "CLE",
+          "injury_status": "Questionable",
+          "from": "I didn’t hear the bell"
+        }
+      ],
+      "waiver_bid": null
+    },
     {
       "type": "free_agent",
       "status": "complete",
@@ -663,7 +721,7 @@
           "name": "Dalton Schultz",
           "position": "TE",
           "team": "HOU",
-          "injury_status": "Questionable",
+          "injury_status": null,
           "to": "I didn’t hear the bell"
         }
       ],
