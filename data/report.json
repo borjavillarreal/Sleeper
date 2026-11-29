@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-28T19:32:53+00:00",
+  "generated_at": "2026-11-29T19:55:54+00:00",
   "league_id": "1394777298468618240",
   "season": "2026",
   "week": 12,
@@ -231,7 +231,7 @@
         "injury_status": "IR"
       }
     ],
-    "points_this_week": 45.2
+    "points_this_week": 69.6
   },
   "opponent": {
     "roster_id": 1,
@@ -399,7 +399,7 @@
         "name": "Malik Washington",
         "position": "WR",
         "team": "MIA",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "points_last_week": 7.1
       },
       {
@@ -449,20 +449,20 @@
   "free_agents_total": 3079,
   "trending_free_agents": [
     {
+      "player_id": "12773",
+      "name": "DJ Uiagalelei",
+      "position": "QB",
+      "team": "LAC",
+      "injury_status": null,
+      "adds_48h": 509661
+    },
+    {
       "player_id": "11631",
       "name": "Brian Thomas Jr.",
       "position": "WR",
       "team": "JAX",
       "injury_status": null,
-      "adds_48h": 440355
-    },
-    {
-      "player_id": "13322",
-      "name": "Sam Roush",
-      "position": "TE",
-      "team": "CHI",
-      "injury_status": null,
-      "adds_48h": 374360
+      "adds_48h": 388735
     },
     {
       "player_id": "13394",
@@ -470,103 +470,15 @@
       "position": "WR",
       "team": "JAX",
       "injury_status": null,
-      "adds_48h": 335538
+      "adds_48h": 357802
     },
     {
-      "player_id": "12773",
-      "name": "DJ Uiagalelei",
-      "position": "QB",
-      "team": "LAC",
-      "injury_status": null,
-      "adds_48h": 328095
-    },
-    {
-      "player_id": "11557",
-      "name": "Joe Milton",
-      "position": "QB",
-      "team": "PHI",
-      "injury_status": null,
-      "adds_48h": 227560
-    },
-    {
-      "player_id": "1373",
-      "name": "Geno Smith",
-      "position": "QB",
-      "team": "NYJ",
-      "injury_status": null,
-      "adds_48h": 220432
-    },
-    {
-      "player_id": "12540",
-      "name": "Chimere Dike",
-      "position": "WR",
-      "team": "TEN",
-      "injury_status": null,
-      "adds_48h": 119358
-    },
-    {
-      "player_id": "NE",
-      "name": "New England Patriots",
-      "position": "DEF",
-      "team": "NE",
-      "injury_status": null,
-      "adds_48h": 115990
-    },
-    {
-      "player_id": "11565",
-      "name": "J.J. McCarthy",
-      "position": "QB",
-      "team": "NYG",
-      "injury_status": null,
-      "adds_48h": 111228
-    },
-    {
-      "player_id": "13269",
-      "name": "Fernando Mendoza",
-      "position": "QB",
-      "team": "LV",
-      "injury_status": null,
-      "adds_48h": 102584
-    },
-    {
-      "player_id": "4147",
-      "name": "Samaje Perine",
-      "position": "RB",
-      "team": "CIN",
-      "injury_status": null,
-      "adds_48h": 89248
-    },
-    {
-      "player_id": "4066",
-      "name": "Evan Engram",
+      "player_id": "13322",
+      "name": "Sam Roush",
       "position": "TE",
-      "team": "DEN",
+      "team": "CHI",
       "injury_status": null,
-      "adds_48h": 89056
-    },
-    {
-      "player_id": "5995",
-      "name": "Justice Hill",
-      "position": "RB",
-      "team": "BAL",
-      "injury_status": null,
-      "adds_48h": 82701
-    },
-    {
-      "player_id": "12496",
-      "name": "Tai Felton",
-      "position": "WR",
-      "team": "MIN",
-      "injury_status": null,
-      "adds_48h": 76554
-    },
-    {
-      "player_id": "CLE",
-      "name": "Cleveland Browns",
-      "position": "DEF",
-      "team": "CLE",
-      "injury_status": null,
-      "adds_48h": 76475
+      "adds_48h": 306502
     },
     {
       "player_id": "2505",
@@ -574,31 +486,71 @@
       "position": "TE",
       "team": "CAR",
       "injury_status": null,
-      "adds_48h": 66105
+      "adds_48h": 250443
     },
     {
-      "player_id": "7527",
-      "name": "Mac Jones",
+      "player_id": "1373",
+      "name": "Geno Smith",
       "position": "QB",
-      "team": "SF",
-      "injury_status": null,
-      "adds_48h": 51494
-    },
-    {
-      "player_id": "13317",
-      "name": "Ted Hurst III",
-      "position": "WR",
-      "team": "TB",
-      "injury_status": null,
-      "adds_48h": 51252
-    },
-    {
-      "player_id": "11625",
-      "name": "Adonai Mitchell",
-      "position": "WR",
       "team": "NYJ",
       "injury_status": null,
-      "adds_48h": 42144
+      "adds_48h": 239608
+    },
+    {
+      "player_id": "9482",
+      "name": "Michael Mayer",
+      "position": "TE",
+      "team": "LV",
+      "injury_status": null,
+      "adds_48h": 185841
+    },
+    {
+      "player_id": "11565",
+      "name": "J.J. McCarthy",
+      "position": "QB",
+      "team": "NYG",
+      "injury_status": null,
+      "adds_48h": 129582
+    },
+    {
+      "player_id": "11557",
+      "name": "Joe Milton",
+      "position": "QB",
+      "team": "PHI",
+      "injury_status": null,
+      "adds_48h": 121020
+    },
+    {
+      "player_id": "12496",
+      "name": "Tai Felton",
+      "position": "WR",
+      "team": "MIN",
+      "injury_status": null,
+      "adds_48h": 115932
+    },
+    {
+      "player_id": "13269",
+      "name": "Fernando Mendoza",
+      "position": "QB",
+      "team": "LV",
+      "injury_status": null,
+      "adds_48h": 97688
+    },
+    {
+      "player_id": "12540",
+      "name": "Chimere Dike",
+      "position": "WR",
+      "team": "TEN",
+      "injury_status": null,
+      "adds_48h": 95643
+    },
+    {
+      "player_id": "4147",
+      "name": "Samaje Perine",
+      "position": "RB",
+      "team": "CIN",
+      "injury_status": null,
+      "adds_48h": 91536
     },
     {
       "player_id": "4177",
@@ -606,31 +558,63 @@
       "position": "WR",
       "team": "NE",
       "injury_status": null,
-      "adds_48h": 41499
+      "adds_48h": 90093
     },
     {
-      "player_id": "5119",
-      "name": "Jason Sanders",
-      "position": "K",
+      "player_id": "13264",
+      "name": "Dohnte Meyers",
+      "position": "WR",
+      "team": "CIN",
+      "injury_status": null,
+      "adds_48h": 73179
+    },
+    {
+      "player_id": "10226",
+      "name": "Andrei Iosivas",
+      "position": "WR",
+      "team": "CIN",
+      "injury_status": null,
+      "adds_48h": 66699
+    },
+    {
+      "player_id": "11603",
+      "name": "AJ Barner",
+      "position": "TE",
+      "team": "SEA",
+      "injury_status": null,
+      "adds_48h": 64998
+    },
+    {
+      "player_id": "11625",
+      "name": "Adonai Mitchell",
+      "position": "WR",
       "team": "NYJ",
       "injury_status": null,
-      "adds_48h": 41435
+      "adds_48h": 63552
     },
     {
-      "player_id": "13296",
-      "name": "Caleb Douglas",
-      "position": "WR",
-      "team": "MIA",
-      "injury_status": null,
-      "adds_48h": 38232
-    },
-    {
-      "player_id": "12491",
-      "name": "Corey Kiner",
+      "player_id": "5995",
+      "name": "Justice Hill",
       "position": "RB",
-      "team": "NE",
+      "team": "BAL",
       "injury_status": null,
-      "adds_48h": 35502
+      "adds_48h": 62676
+    },
+    {
+      "player_id": "7527",
+      "name": "Mac Jones",
+      "position": "QB",
+      "team": "SF",
+      "injury_status": null,
+      "adds_48h": 62485
+    },
+    {
+      "player_id": "WAS",
+      "name": "Washington Commanders",
+      "position": "DEF",
+      "team": "WAS",
+      "injury_status": null,
+      "adds_48h": 50680
     },
     {
       "player_id": "6130",
@@ -638,18 +622,63 @@
       "position": "RB",
       "team": "NYG",
       "injury_status": null,
-      "adds_48h": 32499
+      "adds_48h": 50445
     },
     {
-      "player_id": "6650",
-      "name": "Chase McLaughlin",
-      "position": "K",
-      "team": "TB",
+      "player_id": "11647",
+      "name": "Kimani Vidal",
+      "position": "RB",
+      "team": "LAC",
       "injury_status": null,
-      "adds_48h": 31368
+      "adds_48h": 46910
+    },
+    {
+      "player_id": "CLE",
+      "name": "Cleveland Browns",
+      "position": "DEF",
+      "team": "CLE",
+      "injury_status": null,
+      "adds_48h": 46564
+    },
+    {
+      "player_id": "13296",
+      "name": "Caleb Douglas",
+      "position": "WR",
+      "team": "MIA",
+      "injury_status": null,
+      "adds_48h": 46240
     }
   ],
   "transactions": [
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "created": "2026-11-29T05:47:57.044000+00:00",
+      "teams": [
+        "andrelqtcome"
+      ],
+      "adds": [
+        {
+          "player_id": "NE",
+          "name": "New England Patriots",
+          "position": "DEF",
+          "team": "NE",
+          "injury_status": null,
+          "to": "andrelqtcome"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "WAS",
+          "name": "Washington Commanders",
+          "position": "DEF",
+          "team": "WAS",
+          "injury_status": null,
+          "from": "andrelqtcome"
+        }
+      ],
+      "waiver_bid": null
+    },
     {
       "type": "free_agent",
       "status": "complete",
