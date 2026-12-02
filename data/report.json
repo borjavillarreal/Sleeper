@@ -1,23 +1,23 @@
 {
-  "generated_at": "2026-12-01T01:04:18+00:00",
+  "generated_at": "2026-12-02T10:07:12+00:00",
   "league_id": "1394777298468618240",
   "season": "2026",
-  "week": 12,
-  "previous_week": 11,
+  "week": 13,
+  "previous_week": 12,
   "my_team": {
     "roster_id": 5,
     "owner_id": "1394790260143067136",
     "team_name": "Inappropriate Touchdowns",
-    "record": "5-6-0",
-    "points_last_week": 177.6,
+    "record": "5-7-0",
+    "points_last_week": 87.9,
     "starters": [
       {
         "player_id": "8183",
         "name": "Brock Purdy",
         "position": "QB",
         "team": "SF",
-        "injury_status": "Out",
-        "points_last_week": 28.2
+        "injury_status": "Questionable",
+        "points_last_week": 0.0
       },
       {
         "player_id": "13345",
@@ -25,15 +25,15 @@
         "position": "RB",
         "team": "DEN",
         "injury_status": null,
-        "points_last_week": 34.9
+        "points_last_week": 15.2
       },
       {
         "player_id": "12490",
         "name": "Bhayshul Tuten",
         "position": "RB",
         "team": "JAX",
-        "injury_status": "Out",
-        "points_last_week": 8.3
+        "injury_status": "Questionable",
+        "points_last_week": 0.0
       },
       {
         "player_id": "10229",
@@ -41,7 +41,7 @@
         "position": "WR",
         "team": "KC",
         "injury_status": null,
-        "points_last_week": 11.3
+        "points_last_week": 3.9
       },
       {
         "player_id": "11632",
@@ -49,7 +49,7 @@
         "position": "WR",
         "team": "NYG",
         "injury_status": null,
-        "points_last_week": 18.5
+        "points_last_week": 11.7
       },
       {
         "player_id": "1466",
@@ -57,7 +57,7 @@
         "position": "TE",
         "team": "KC",
         "injury_status": null,
-        "points_last_week": 25.4
+        "points_last_week": 11.1
       },
       {
         "player_id": "3198",
@@ -65,7 +65,7 @@
         "position": "RB",
         "team": "BAL",
         "injury_status": null,
-        "points_last_week": 19.1
+        "points_last_week": 9.6
       },
       {
         "player_id": "8146",
@@ -73,7 +73,7 @@
         "position": "WR",
         "team": "NYJ",
         "injury_status": null,
-        "points_last_week": 6.9
+        "points_last_week": 11.4
       },
       {
         "player_id": "13833",
@@ -81,7 +81,7 @@
         "position": "K",
         "team": "NYG",
         "injury_status": null,
-        "points_last_week": 12.0
+        "points_last_week": 10.0
       },
       {
         "player_id": "KC",
@@ -89,7 +89,7 @@
         "position": "DEF",
         "team": "KC",
         "injury_status": null,
-        "points_last_week": 13.0
+        "points_last_week": 15.0
       }
     ],
     "players": [
@@ -99,39 +99,7 @@
         "position": "RB",
         "team": "DEN",
         "injury_status": null,
-        "points_last_week": 34.9
-      },
-      {
-        "player_id": "8183",
-        "name": "Brock Purdy",
-        "position": "QB",
-        "team": "SF",
-        "injury_status": "Out",
-        "points_last_week": 28.2
-      },
-      {
-        "player_id": "1466",
-        "name": "Travis Kelce",
-        "position": "TE",
-        "team": "KC",
-        "injury_status": null,
-        "points_last_week": 25.4
-      },
-      {
-        "player_id": "3198",
-        "name": "Derrick Henry",
-        "position": "RB",
-        "team": "BAL",
-        "injury_status": null,
-        "points_last_week": 19.1
-      },
-      {
-        "player_id": "11632",
-        "name": "Malik Nabers",
-        "position": "WR",
-        "team": "NYG",
-        "injury_status": null,
-        "points_last_week": 18.5
+        "points_last_week": 15.2
       },
       {
         "player_id": "KC",
@@ -139,39 +107,15 @@
         "position": "DEF",
         "team": "KC",
         "injury_status": null,
-        "points_last_week": 13.0
+        "points_last_week": 15.0
       },
       {
-        "player_id": "13833",
-        "name": "Dominic Zvada",
-        "position": "K",
+        "player_id": "11632",
+        "name": "Malik Nabers",
+        "position": "WR",
         "team": "NYG",
         "injury_status": null,
-        "points_last_week": 12.0
-      },
-      {
-        "player_id": "10229",
-        "name": "Rashee Rice",
-        "position": "WR",
-        "team": "KC",
-        "injury_status": null,
-        "points_last_week": 11.3
-      },
-      {
-        "player_id": "9500",
-        "name": "Josh Downs",
-        "position": "WR",
-        "team": "KC",
-        "injury_status": null,
-        "points_last_week": 9.9
-      },
-      {
-        "player_id": "12490",
-        "name": "Bhayshul Tuten",
-        "position": "RB",
-        "team": "JAX",
-        "injury_status": "Out",
-        "points_last_week": 8.3
+        "points_last_week": 11.7
       },
       {
         "player_id": "8146",
@@ -179,15 +123,15 @@
         "position": "WR",
         "team": "NYJ",
         "injury_status": null,
-        "points_last_week": 6.9
+        "points_last_week": 11.4
       },
       {
-        "player_id": "12474",
-        "name": "Woody Marks",
-        "position": "RB",
-        "team": "HOU",
+        "player_id": "1466",
+        "name": "Travis Kelce",
+        "position": "TE",
+        "team": "KC",
         "injury_status": null,
-        "points_last_week": 0.0
+        "points_last_week": 11.1
       },
       {
         "player_id": "12718",
@@ -195,6 +139,54 @@
         "position": "WR",
         "team": "LAR",
         "injury_status": null,
+        "points_last_week": 10.9
+      },
+      {
+        "player_id": "13833",
+        "name": "Dominic Zvada",
+        "position": "K",
+        "team": "NYG",
+        "injury_status": null,
+        "points_last_week": 10.0
+      },
+      {
+        "player_id": "3198",
+        "name": "Derrick Henry",
+        "position": "RB",
+        "team": "BAL",
+        "injury_status": null,
+        "points_last_week": 9.6
+      },
+      {
+        "player_id": "12474",
+        "name": "Woody Marks",
+        "position": "RB",
+        "team": "HOU",
+        "injury_status": null,
+        "points_last_week": 8.8
+      },
+      {
+        "player_id": "10229",
+        "name": "Rashee Rice",
+        "position": "WR",
+        "team": "KC",
+        "injury_status": null,
+        "points_last_week": 3.9
+      },
+      {
+        "player_id": "9500",
+        "name": "Josh Downs",
+        "position": "WR",
+        "team": "KC",
+        "injury_status": null,
+        "points_last_week": 2.3
+      },
+      {
+        "player_id": "12490",
+        "name": "Bhayshul Tuten",
+        "position": "RB",
+        "team": "JAX",
+        "injury_status": "Questionable",
         "points_last_week": 0.0
       },
       {
@@ -203,6 +195,14 @@
         "position": "WR",
         "team": "NYJ",
         "injury_status": "Out",
+        "points_last_week": 0.0
+      },
+      {
+        "player_id": "8183",
+        "name": "Brock Purdy",
+        "position": "QB",
+        "team": "SF",
+        "injury_status": "Questionable",
         "points_last_week": 0.0
       },
       {
@@ -218,7 +218,7 @@
         "name": "Jordan Addison",
         "position": "WR",
         "team": "MIN",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "points_last_week": 0.0
       }
     ],
@@ -231,246 +231,246 @@
         "injury_status": "IR"
       }
     ],
-    "points_this_week": 87.9
+    "points_this_week": 0.0
   },
   "opponent": {
-    "roster_id": 1,
-    "owner_id": "1389316376203644928",
-    "team_name": "Osama Bin Madden",
-    "record": "7-4-0",
-    "points_last_week": 164.76,
+    "roster_id": 4,
+    "owner_id": "1394790014524616704",
+    "team_name": "Njigbas in Paris",
+    "record": "9-3-0",
+    "points_last_week": 159.0,
     "starters": [
       {
-        "player_id": "3163",
-        "name": "Jared Goff",
+        "player_id": "11566",
+        "name": "Jayden Daniels",
         "position": "QB",
-        "team": "DET",
+        "team": "WAS",
         "injury_status": null,
-        "points_last_week": 24.36
+        "points_last_week": 7.1
       },
       {
-        "player_id": "9221",
-        "name": "Jahmyr Gibbs",
+        "player_id": "7594",
+        "name": "Chuba Hubbard",
         "position": "RB",
-        "team": "DET",
-        "injury_status": null,
-        "points_last_week": 27.8
-      },
-      {
-        "player_id": "8138",
-        "name": "James Cook III",
-        "position": "RB",
-        "team": "BUF",
-        "injury_status": null,
-        "points_last_week": 17.2
-      },
-      {
-        "player_id": "8167",
-        "name": "Christian Watson",
-        "position": "WR",
-        "team": "GB",
-        "injury_status": "Out",
-        "points_last_week": 0.0
-      },
-      {
-        "player_id": "12526",
-        "name": "Tetairoa McMillan",
-        "position": "WR",
         "team": "CAR",
         "injury_status": null,
-        "points_last_week": 19.1
+        "points_last_week": 44.0
       },
       {
-        "player_id": "8131",
-        "name": "Isaiah Likely",
-        "position": "TE",
-        "team": "NYG",
-        "injury_status": null,
-        "points_last_week": 4.5
-      },
-      {
-        "player_id": "4217",
-        "name": "George Kittle",
-        "position": "TE",
-        "team": "SF",
-        "injury_status": null,
-        "points_last_week": 18.4
-      },
-      {
-        "player_id": "8150",
-        "name": "Kyren Williams",
+        "player_id": "5850",
+        "name": "Josh Jacobs",
         "position": "RB",
-        "team": "LAR",
+        "team": "GB",
         "injury_status": "Questionable",
         "points_last_week": 0.0
       },
       {
-        "player_id": "7042",
-        "name": "Tyler Bass",
-        "position": "K",
-        "team": "BUF",
+        "player_id": "6786",
+        "name": "CeeDee Lamb",
+        "position": "WR",
+        "team": "DAL",
         "injury_status": null,
-        "points_last_week": 14.0
+        "points_last_week": 20.4
       },
       {
-        "player_id": "DEN",
-        "name": "Denver Broncos",
-        "position": "DEF",
+        "player_id": "6794",
+        "name": "Justin Jefferson",
+        "position": "WR",
+        "team": "MIN",
+        "injury_status": null,
+        "points_last_week": 15.4
+      },
+      {
+        "player_id": "9484",
+        "name": "Tucker Kraft",
+        "position": "TE",
+        "team": "GB",
+        "injury_status": null,
+        "points_last_week": null
+      },
+      {
+        "player_id": "8144",
+        "name": "Chris Olave",
+        "position": "WR",
+        "team": "NO",
+        "injury_status": null,
+        "points_last_week": 19.9
+      },
+      {
+        "player_id": "7526",
+        "name": "Jaylen Waddle",
+        "position": "WR",
         "team": "DEN",
         "injury_status": null,
-        "points_last_week": 17.0
+        "points_last_week": null
+      },
+      {
+        "player_id": "11533",
+        "name": "Brandon Aubrey",
+        "position": "K",
+        "team": "DAL",
+        "injury_status": null,
+        "points_last_week": 8.0
+      },
+      {
+        "player_id": "MIN",
+        "name": "Minnesota Vikings",
+        "position": "DEF",
+        "team": "MIN",
+        "injury_status": null,
+        "points_last_week": 24.0
       }
     ],
     "players": [
       {
-        "player_id": "9221",
-        "name": "Jahmyr Gibbs",
+        "player_id": "7594",
+        "name": "Chuba Hubbard",
         "position": "RB",
-        "team": "DET",
-        "injury_status": null,
-        "points_last_week": 27.8
-      },
-      {
-        "player_id": "3163",
-        "name": "Jared Goff",
-        "position": "QB",
-        "team": "DET",
-        "injury_status": null,
-        "points_last_week": 24.36
-      },
-      {
-        "player_id": "12526",
-        "name": "Tetairoa McMillan",
-        "position": "WR",
         "team": "CAR",
         "injury_status": null,
-        "points_last_week": 19.1
+        "points_last_week": 44.0
       },
       {
-        "player_id": "4217",
-        "name": "George Kittle",
-        "position": "TE",
-        "team": "SF",
-        "injury_status": null,
-        "points_last_week": 18.4
+        "player_id": "11560",
+        "name": "Caleb Williams",
+        "position": "QB",
+        "team": "CHI",
+        "injury_status": "Questionable",
+        "points_last_week": 29.3
       },
       {
-        "player_id": "8138",
-        "name": "James Cook III",
-        "position": "RB",
-        "team": "BUF",
-        "injury_status": null,
-        "points_last_week": 17.2
-      },
-      {
-        "player_id": "DEN",
-        "name": "Denver Broncos",
+        "player_id": "MIN",
+        "name": "Minnesota Vikings",
         "position": "DEF",
-        "team": "DEN",
+        "team": "MIN",
         "injury_status": null,
-        "points_last_week": 17.0
+        "points_last_week": 24.0
       },
       {
-        "player_id": "8134",
-        "name": "Khalil Shakir",
+        "player_id": "12514",
+        "name": "Emeka Egbuka",
         "position": "WR",
-        "team": "BUF",
+        "team": "TB",
         "injury_status": null,
-        "points_last_week": 15.3
+        "points_last_week": 20.4
       },
       {
-        "player_id": "7042",
-        "name": "Tyler Bass",
-        "position": "K",
-        "team": "BUF",
+        "player_id": "6786",
+        "name": "CeeDee Lamb",
+        "position": "WR",
+        "team": "DAL",
         "injury_status": null,
-        "points_last_week": 14.0
+        "points_last_week": 20.4
       },
       {
-        "player_id": "7021",
-        "name": "Rico Dowdle",
+        "player_id": "8144",
+        "name": "Chris Olave",
+        "position": "WR",
+        "team": "NO",
+        "injury_status": null,
+        "points_last_week": 19.9
+      },
+      {
+        "player_id": "6794",
+        "name": "Justin Jefferson",
+        "position": "WR",
+        "team": "MIN",
+        "injury_status": null,
+        "points_last_week": 15.4
+      },
+      {
+        "player_id": "8408",
+        "name": "Jordan Mason",
         "position": "RB",
-        "team": "PIT",
+        "team": "MIN",
         "injury_status": null,
-        "points_last_week": 7.4
+        "points_last_week": 13.5
       },
       {
-        "player_id": "11610",
-        "name": "Malik Washington",
-        "position": "WR",
-        "team": "MIA",
-        "injury_status": "Out",
+        "player_id": "12518",
+        "name": "Tyler Warren",
+        "position": "TE",
+        "team": "IND",
+        "injury_status": null,
+        "points_last_week": 12.3
+      },
+      {
+        "player_id": "11533",
+        "name": "Brandon Aubrey",
+        "position": "K",
+        "team": "DAL",
+        "injury_status": null,
+        "points_last_week": 8.0
+      },
+      {
+        "player_id": "11566",
+        "name": "Jayden Daniels",
+        "position": "QB",
+        "team": "WAS",
+        "injury_status": null,
         "points_last_week": 7.1
       },
       {
-        "player_id": "10213",
-        "name": "Tre Tucker",
-        "position": "WR",
-        "team": "LV",
-        "injury_status": null,
-        "points_last_week": 7.0
-      },
-      {
-        "player_id": "8131",
-        "name": "Isaiah Likely",
-        "position": "TE",
-        "team": "NYG",
-        "injury_status": null,
-        "points_last_week": 4.5
-      },
-      {
-        "player_id": "8150",
-        "name": "Kyren Williams",
+        "player_id": "12469",
+        "name": "Dylan Sampson",
         "position": "RB",
-        "team": "LAR",
+        "team": "CLE",
+        "injury_status": null,
+        "points_last_week": 6.1
+      },
+      {
+        "player_id": "5850",
+        "name": "Josh Jacobs",
+        "position": "RB",
+        "team": "GB",
         "injury_status": "Questionable",
         "points_last_week": 0.0
       },
       {
-        "player_id": "8167",
-        "name": "Christian Watson",
-        "position": "WR",
-        "team": "GB",
+        "player_id": "12517",
+        "name": "Colston Loveland",
+        "position": "TE",
+        "team": "CHI",
         "injury_status": "Out",
-        "points_last_week": 0.0
+        "points_last_week": -0.5
       },
       {
-        "player_id": "LAR",
-        "name": "Los Angeles Rams",
-        "position": "DEF",
-        "team": "LAR",
+        "player_id": "7526",
+        "name": "Jaylen Waddle",
+        "position": "WR",
+        "team": "DEN",
         "injury_status": null,
-        "points_last_week": 0.0
+        "points_last_week": null
+      },
+      {
+        "player_id": "9484",
+        "name": "Tucker Kraft",
+        "position": "TE",
+        "team": "GB",
+        "injury_status": null,
+        "points_last_week": null
       }
     ],
-    "injured_reserve": [],
-    "points_this_week": 157.02
+    "injured_reserve": [
+      {
+        "player_id": "12517",
+        "name": "Colston Loveland",
+        "position": "TE",
+        "team": "CHI",
+        "injury_status": "Out"
+      }
+    ],
+    "points_this_week": 0.0
   },
-  "free_agents_total": 3079,
+  "free_agents_total": 3078,
   "trending_free_agents": [
-    {
-      "player_id": "2505",
-      "name": "Darren Waller",
-      "position": "TE",
-      "team": "CAR",
-      "injury_status": null,
-      "adds_48h": 522774
-    },
-    {
-      "player_id": "9482",
-      "name": "Michael Mayer",
-      "position": "TE",
-      "team": "LV",
-      "injury_status": null,
-      "adds_48h": 443097
-    },
     {
       "player_id": "13322",
       "name": "Sam Roush",
       "position": "TE",
       "team": "CHI",
       "injury_status": null,
-      "adds_48h": 332577
+      "adds_48h": 2923144
     },
     {
       "player_id": "13285",
@@ -478,15 +478,7 @@
       "position": "WR",
       "team": "NYG",
       "injury_status": null,
-      "adds_48h": 273135
-    },
-    {
-      "player_id": "11557",
-      "name": "Joe Milton",
-      "position": "QB",
-      "team": "PHI",
-      "injury_status": null,
-      "adds_48h": 250340
+      "adds_48h": 1425870
     },
     {
       "player_id": "12524",
@@ -494,7 +486,15 @@
       "position": "QB",
       "team": "CLE",
       "injury_status": null,
-      "adds_48h": 238672
+      "adds_48h": 1176224
+    },
+    {
+      "player_id": "11562",
+      "name": "Spencer Rattler",
+      "position": "QB",
+      "team": "NO",
+      "injury_status": null,
+      "adds_48h": 1114536
     },
     {
       "player_id": "6783",
@@ -502,71 +502,15 @@
       "position": "WR",
       "team": "CLE",
       "injury_status": null,
-      "adds_48h": 225450
+      "adds_48h": 576855
     },
     {
-      "player_id": "12773",
-      "name": "DJ Uiagalelei",
-      "position": "QB",
-      "team": "LAC",
+      "player_id": "1433",
+      "name": "Brandon McManus",
+      "position": "K",
+      "team": "LAR",
       "injury_status": null,
-      "adds_48h": 204534
-    },
-    {
-      "player_id": "13394",
-      "name": "Josh Cameron",
-      "position": "WR",
-      "team": "JAX",
-      "injury_status": null,
-      "adds_48h": 183160
-    },
-    {
-      "player_id": "11631",
-      "name": "Brian Thomas Jr.",
-      "position": "WR",
-      "team": "JAX",
-      "injury_status": null,
-      "adds_48h": 104315
-    },
-    {
-      "player_id": "10226",
-      "name": "Andrei Iosivas",
-      "position": "WR",
-      "team": "CIN",
-      "injury_status": null,
-      "adds_48h": 90018
-    },
-    {
-      "player_id": "5995",
-      "name": "Justice Hill",
-      "position": "RB",
-      "team": "BAL",
-      "injury_status": null,
-      "adds_48h": 87813
-    },
-    {
-      "player_id": "11603",
-      "name": "AJ Barner",
-      "position": "TE",
-      "team": "SEA",
-      "injury_status": null,
-      "adds_48h": 79668
-    },
-    {
-      "player_id": "1373",
-      "name": "Geno Smith",
-      "position": "QB",
-      "team": "NYJ",
-      "injury_status": null,
-      "adds_48h": 78768
-    },
-    {
-      "player_id": "4177",
-      "name": "Mack Hollins",
-      "position": "WR",
-      "team": "NE",
-      "injury_status": "Questionable",
-      "adds_48h": 75951
+      "adds_48h": 486816
     },
     {
       "player_id": "12540",
@@ -574,55 +518,79 @@
       "position": "WR",
       "team": "TEN",
       "injury_status": null,
-      "adds_48h": 72729
+      "adds_48h": 468036
     },
     {
-      "player_id": "4147",
-      "name": "Samaje Perine",
-      "position": "RB",
-      "team": "CIN",
-      "injury_status": null,
-      "adds_48h": 72664
-    },
-    {
-      "player_id": "12496",
-      "name": "Tai Felton",
-      "position": "WR",
-      "team": "MIN",
-      "injury_status": null,
-      "adds_48h": 70338
-    },
-    {
-      "player_id": "11625",
-      "name": "Adonai Mitchell",
-      "position": "WR",
-      "team": "NYJ",
-      "injury_status": null,
-      "adds_48h": 69672
-    },
-    {
-      "player_id": "8111",
-      "name": "Cade Otton",
+      "player_id": "11603",
+      "name": "AJ Barner",
       "position": "TE",
-      "team": "TB",
+      "team": "SEA",
       "injury_status": null,
-      "adds_48h": 68292
+      "adds_48h": 387672
     },
     {
-      "player_id": "11628",
-      "name": "Marvin Harrison Jr.",
+      "player_id": "11577",
+      "name": "Will Shipley",
+      "position": "RB",
+      "team": "PHI",
+      "injury_status": null,
+      "adds_48h": 313986
+    },
+    {
+      "player_id": "8135",
+      "name": "Treylon Burks",
       "position": "WR",
-      "team": "HOU",
-      "injury_status": null,
-      "adds_48h": 65448
+      "team": "WAS",
+      "injury_status": "Questionable",
+      "adds_48h": 305487
     },
     {
-      "player_id": "13269",
-      "name": "Fernando Mendoza",
-      "position": "QB",
+      "player_id": "SF",
+      "name": "San Francisco 49ers",
+      "position": "DEF",
+      "team": "SF",
+      "injury_status": null,
+      "adds_48h": 265857
+    },
+    {
+      "player_id": "4039",
+      "name": "Cooper Kupp",
+      "position": "WR",
+      "team": "SEA",
+      "injury_status": null,
+      "adds_48h": 251538
+    },
+    {
+      "player_id": "13968",
+      "name": "Drew Stevens",
+      "position": "K",
+      "team": "WAS",
+      "injury_status": null,
+      "adds_48h": 235916
+    },
+    {
+      "player_id": "13394",
+      "name": "Josh Cameron",
+      "position": "WR",
+      "team": "JAX",
+      "injury_status": null,
+      "adds_48h": 218064
+    },
+    {
+      "player_id": "11834",
+      "name": "Devaughn Vele",
+      "position": "WR",
+      "team": "NO",
+      "injury_status": null,
+      "adds_48h": 213269
+    },
+    {
+      "player_id": "9482",
+      "name": "Michael Mayer",
+      "position": "TE",
       "team": "LV",
       "injury_status": null,
-      "adds_48h": 65216
+      "adds_48h": 195912
     },
     {
       "player_id": "1264",
@@ -630,272 +598,117 @@
       "position": "K",
       "team": "KC",
       "injury_status": null,
-      "adds_48h": 58038
+      "adds_48h": 192906
     },
     {
-      "player_id": "13264",
-      "name": "Dohnte Meyers",
+      "player_id": "4147",
+      "name": "Samaje Perine",
+      "position": "RB",
+      "team": "CIN",
+      "injury_status": null,
+      "adds_48h": 176748
+    },
+    {
+      "player_id": "11628",
+      "name": "Marvin Harrison Jr.",
+      "position": "WR",
+      "team": "HOU",
+      "injury_status": null,
+      "adds_48h": 173552
+    },
+    {
+      "player_id": "5995",
+      "name": "Justice Hill",
+      "position": "RB",
+      "team": "BAL",
+      "injury_status": null,
+      "adds_48h": 159282
+    },
+    {
+      "player_id": "10226",
+      "name": "Andrei Iosivas",
       "position": "WR",
       "team": "CIN",
       "injury_status": null,
-      "adds_48h": 57672
+      "adds_48h": 151209
     },
     {
-      "player_id": "6130",
-      "name": "Devin Singletary",
-      "position": "RB",
-      "team": "NYG",
+      "player_id": "7812",
+      "name": "Simi Fehoko",
+      "position": "WR",
+      "team": "ARI",
       "injury_status": null,
-      "adds_48h": 56835
+      "adds_48h": 143432
+    },
+    {
+      "player_id": "GB",
+      "name": "Green Bay Packers",
+      "position": "DEF",
+      "team": "GB",
+      "injury_status": null,
+      "adds_48h": 143244
+    },
+    {
+      "player_id": "8121",
+      "name": "Romeo Doubs",
+      "position": "WR",
+      "team": "NE",
+      "injury_status": "IR",
+      "adds_48h": 128376
+    },
+    {
+      "player_id": "13545",
+      "name": "Trey Smack",
+      "position": "K",
+      "team": "GB",
+      "injury_status": null,
+      "adds_48h": 126288
     }
   ],
   "transactions": [
     {
       "type": "free_agent",
       "status": "complete",
-      "created": "2026-11-29T05:47:57.044000+00:00",
-      "teams": [
-        "andrelqtcome"
-      ],
-      "adds": [
-        {
-          "player_id": "NE",
-          "name": "New England Patriots",
-          "position": "DEF",
-          "team": "NE",
-          "injury_status": null,
-          "to": "andrelqtcome"
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "WAS",
-          "name": "Washington Commanders",
-          "position": "DEF",
-          "team": "WAS",
-          "injury_status": null,
-          "from": "andrelqtcome"
-        }
-      ],
-      "waiver_bid": null
-    },
-    {
-      "type": "free_agent",
-      "status": "complete",
-      "created": "2026-11-27T21:00:33.889000+00:00",
-      "teams": [
-        "I didn’t hear the bell"
-      ],
-      "adds": [
-        {
-          "player_id": "5947",
-          "name": "Jakobi Meyers",
-          "position": "WR",
-          "team": "JAX",
-          "injury_status": null,
-          "to": "I didn’t hear the bell"
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "11631",
-          "name": "Brian Thomas Jr.",
-          "position": "WR",
-          "team": "JAX",
-          "injury_status": null,
-          "from": "I didn’t hear the bell"
-        }
-      ],
-      "waiver_bid": null
-    },
-    {
-      "type": "free_agent",
-      "status": "complete",
-      "created": "2026-11-27T20:59:31.529000+00:00",
-      "teams": [
-        "I didn’t hear the bell"
-      ],
-      "adds": [
-        {
-          "player_id": "11631",
-          "name": "Brian Thomas Jr.",
-          "position": "WR",
-          "team": "JAX",
-          "injury_status": null,
-          "to": "I didn’t hear the bell"
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "13346",
-          "name": "Denzel Boston",
-          "position": "WR",
-          "team": "CLE",
-          "injury_status": "Out",
-          "from": "I didn’t hear the bell"
-        }
-      ],
-      "waiver_bid": null
-    },
-    {
-      "type": "free_agent",
-      "status": "complete",
-      "created": "2026-11-27T14:46:04.803000+00:00",
-      "teams": [
-        "I didn’t hear the bell"
-      ],
-      "adds": [
-        {
-          "player_id": "5001",
-          "name": "Dalton Schultz",
-          "position": "TE",
-          "team": "HOU",
-          "injury_status": null,
-          "to": "I didn’t hear the bell"
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "9482",
-          "name": "Michael Mayer",
-          "position": "TE",
-          "team": "LV",
-          "injury_status": null,
-          "from": "I didn’t hear the bell"
-        }
-      ],
-      "waiver_bid": null
-    },
-    {
-      "type": "free_agent",
-      "status": "complete",
-      "created": "2026-11-26T02:34:11.935000+00:00",
-      "teams": [
-        "andrelqtcome"
-      ],
-      "adds": [
-        {
-          "player_id": "WAS",
-          "name": "Washington Commanders",
-          "position": "DEF",
-          "team": "WAS",
-          "injury_status": null,
-          "to": "andrelqtcome"
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "BUF",
-          "name": "Buffalo Bills",
-          "position": "DEF",
-          "team": "BUF",
-          "injury_status": null,
-          "from": "andrelqtcome"
-        }
-      ],
-      "waiver_bid": null
-    },
-    {
-      "type": "free_agent",
-      "status": "complete",
-      "created": "2026-11-24T16:27:00.814000+00:00",
-      "teams": [
-        "Big TDs"
-      ],
-      "adds": [],
-      "drops": [
-        {
-          "player_id": "7526",
-          "name": "Jaylen Waddle",
-          "position": "WR",
-          "team": "DEN",
-          "injury_status": null,
-          "from": "Big TDs"
-        }
-      ],
-      "waiver_bid": null
-    },
-    {
-      "type": "free_agent",
-      "status": "complete",
-      "created": "2026-11-24T11:45:47.860000+00:00",
+      "created": "2026-12-01T15:49:31.459000+00:00",
       "teams": [
         "Njigbas in Paris"
       ],
       "adds": [
         {
-          "player_id": "13301",
-          "name": "Antonio Williams",
-          "position": "WR",
-          "team": "WAS",
-          "injury_status": "Questionable",
+          "player_id": "9484",
+          "name": "Tucker Kraft",
+          "position": "TE",
+          "team": "GB",
+          "injury_status": null,
           "to": "Njigbas in Paris"
         }
       ],
-      "drops": [
-        {
-          "player_id": "13414",
-          "name": "Kaelon Black",
-          "position": "RB",
-          "team": "SF",
-          "injury_status": null,
-          "from": "Njigbas in Paris"
-        }
-      ],
+      "drops": [],
       "waiver_bid": null
     },
     {
       "type": "free_agent",
       "status": "complete",
-      "created": "2026-11-24T08:17:52.255000+00:00",
+      "created": "2026-12-01T08:45:50.333000+00:00",
       "teams": [
         "MOST FEARED"
       ],
       "adds": [
         {
-          "player_id": "4017",
-          "name": "Deshaun Watson",
-          "position": "QB",
-          "team": "CLE",
-          "injury_status": "Out",
-          "to": "MOST FEARED"
-        }
-      ],
-      "drops": [
-        {
-          "player_id": "9228",
-          "name": "Bryce Young",
-          "position": "QB",
-          "team": "CAR",
-          "injury_status": null,
-          "from": "MOST FEARED"
-        }
-      ],
-      "waiver_bid": null
-    },
-    {
-      "type": "free_agent",
-      "status": "complete",
-      "created": "2026-11-24T08:13:52.844000+00:00",
-      "teams": [
-        "MOST FEARED"
-      ],
-      "adds": [
-        {
-          "player_id": "TB",
-          "name": "Tampa Bay Buccaneers",
-          "position": "DEF",
-          "team": "TB",
+          "player_id": "13294",
+          "name": "Makai Lemon",
+          "position": "WR",
+          "team": "PHI",
           "injury_status": null,
           "to": "MOST FEARED"
         }
       ],
       "drops": [
         {
-          "player_id": "PIT",
-          "name": "Pittsburgh Steelers",
-          "position": "DEF",
-          "team": "PIT",
+          "player_id": "11783",
+          "name": "Ryan Flournoy",
+          "position": "WR",
+          "team": "DAL",
           "injury_status": null,
           "from": "MOST FEARED"
         }
