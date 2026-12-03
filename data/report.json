@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-02T10:07:12+00:00",
+  "generated_at": "2026-12-03T14:29:07+00:00",
   "league_id": "1394777298468618240",
   "season": "2026",
   "week": 13,
@@ -48,7 +48,7 @@
         "name": "Malik Nabers",
         "position": "WR",
         "team": "NYG",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "points_last_week": 11.7
       },
       {
@@ -114,7 +114,7 @@
         "name": "Malik Nabers",
         "position": "WR",
         "team": "NYG",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "points_last_week": 11.7
       },
       {
@@ -335,7 +335,7 @@
         "name": "Caleb Williams",
         "position": "QB",
         "team": "CHI",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "points_last_week": 29.3
       },
       {
@@ -470,23 +470,7 @@
       "position": "TE",
       "team": "CHI",
       "injury_status": null,
-      "adds_48h": 2923144
-    },
-    {
-      "player_id": "13285",
-      "name": "Malachi Fields",
-      "position": "WR",
-      "team": "NYG",
-      "injury_status": null,
-      "adds_48h": 1425870
-    },
-    {
-      "player_id": "12524",
-      "name": "Shedeur Sanders",
-      "position": "QB",
-      "team": "CLE",
-      "injury_status": null,
-      "adds_48h": 1176224
+      "adds_48h": 2921128
     },
     {
       "player_id": "11562",
@@ -494,15 +478,23 @@
       "position": "QB",
       "team": "NO",
       "injury_status": null,
-      "adds_48h": 1114536
+      "adds_48h": 1469776
     },
     {
-      "player_id": "6783",
-      "name": "Jerry Jeudy",
+      "player_id": "13285",
+      "name": "Malachi Fields",
       "position": "WR",
+      "team": "NYG",
+      "injury_status": null,
+      "adds_48h": 1415080
+    },
+    {
+      "player_id": "12524",
+      "name": "Shedeur Sanders",
+      "position": "QB",
       "team": "CLE",
       "injury_status": null,
-      "adds_48h": 576855
+      "adds_48h": 1001696
     },
     {
       "player_id": "1433",
@@ -510,15 +502,23 @@
       "position": "K",
       "team": "LAR",
       "injury_status": null,
-      "adds_48h": 486816
+      "adds_48h": 843168
     },
     {
       "player_id": "12540",
       "name": "Chimere Dike",
       "position": "WR",
       "team": "TEN",
-      "injury_status": null,
-      "adds_48h": 468036
+      "injury_status": "Questionable",
+      "adds_48h": 810297
+    },
+    {
+      "player_id": "6783",
+      "name": "Jerry Jeudy",
+      "position": "WR",
+      "team": "CLE",
+      "injury_status": "Questionable",
+      "adds_48h": 676899
     },
     {
       "player_id": "11603",
@@ -526,71 +526,7 @@
       "position": "TE",
       "team": "SEA",
       "injury_status": null,
-      "adds_48h": 387672
-    },
-    {
-      "player_id": "11577",
-      "name": "Will Shipley",
-      "position": "RB",
-      "team": "PHI",
-      "injury_status": null,
-      "adds_48h": 313986
-    },
-    {
-      "player_id": "8135",
-      "name": "Treylon Burks",
-      "position": "WR",
-      "team": "WAS",
-      "injury_status": "Questionable",
-      "adds_48h": 305487
-    },
-    {
-      "player_id": "SF",
-      "name": "San Francisco 49ers",
-      "position": "DEF",
-      "team": "SF",
-      "injury_status": null,
-      "adds_48h": 265857
-    },
-    {
-      "player_id": "4039",
-      "name": "Cooper Kupp",
-      "position": "WR",
-      "team": "SEA",
-      "injury_status": null,
-      "adds_48h": 251538
-    },
-    {
-      "player_id": "13968",
-      "name": "Drew Stevens",
-      "position": "K",
-      "team": "WAS",
-      "injury_status": null,
-      "adds_48h": 235916
-    },
-    {
-      "player_id": "13394",
-      "name": "Josh Cameron",
-      "position": "WR",
-      "team": "JAX",
-      "injury_status": null,
-      "adds_48h": 218064
-    },
-    {
-      "player_id": "11834",
-      "name": "Devaughn Vele",
-      "position": "WR",
-      "team": "NO",
-      "injury_status": null,
-      "adds_48h": 213269
-    },
-    {
-      "player_id": "9482",
-      "name": "Michael Mayer",
-      "position": "TE",
-      "team": "LV",
-      "injury_status": null,
-      "adds_48h": 195912
+      "adds_48h": 636936
     },
     {
       "player_id": "1264",
@@ -598,39 +534,71 @@
       "position": "K",
       "team": "KC",
       "injury_status": null,
-      "adds_48h": 192906
+      "adds_48h": 457818
     },
     {
-      "player_id": "4147",
-      "name": "Samaje Perine",
-      "position": "RB",
-      "team": "CIN",
-      "injury_status": null,
-      "adds_48h": 176748
-    },
-    {
-      "player_id": "11628",
-      "name": "Marvin Harrison Jr.",
+      "player_id": "8135",
+      "name": "Treylon Burks",
       "position": "WR",
-      "team": "HOU",
-      "injury_status": null,
-      "adds_48h": 173552
+      "team": "WAS",
+      "injury_status": "Questionable",
+      "adds_48h": 438270
     },
     {
-      "player_id": "5995",
-      "name": "Justice Hill",
+      "player_id": "9506",
+      "name": "Sean Tucker",
       "position": "RB",
-      "team": "BAL",
+      "team": "TB",
       "injury_status": null,
-      "adds_48h": 159282
+      "adds_48h": 419490
     },
     {
-      "player_id": "10226",
-      "name": "Andrei Iosivas",
+      "player_id": "4039",
+      "name": "Cooper Kupp",
       "position": "WR",
-      "team": "CIN",
+      "team": "SEA",
       "injury_status": null,
-      "adds_48h": 151209
+      "adds_48h": 384216
+    },
+    {
+      "player_id": "11577",
+      "name": "Will Shipley",
+      "position": "RB",
+      "team": "PHI",
+      "injury_status": "Questionable",
+      "adds_48h": 373014
+    },
+    {
+      "player_id": "11834",
+      "name": "Devaughn Vele",
+      "position": "WR",
+      "team": "NO",
+      "injury_status": null,
+      "adds_48h": 320698
+    },
+    {
+      "player_id": "13394",
+      "name": "Josh Cameron",
+      "position": "WR",
+      "team": "JAX",
+      "injury_status": null,
+      "adds_48h": 299228
+    },
+    {
+      "player_id": "13968",
+      "name": "Drew Stevens",
+      "position": "K",
+      "team": "WAS",
+      "injury_status": null,
+      "adds_48h": 291098
+    },
+    {
+      "player_id": "SF",
+      "name": "San Francisco 49ers",
+      "position": "DEF",
+      "team": "SF",
+      "injury_status": null,
+      "adds_48h": 277224
     },
     {
       "player_id": "7812",
@@ -638,23 +606,15 @@
       "position": "WR",
       "team": "ARI",
       "injury_status": null,
-      "adds_48h": 143432
+      "adds_48h": 259752
     },
     {
-      "player_id": "GB",
-      "name": "Green Bay Packers",
-      "position": "DEF",
-      "team": "GB",
+      "player_id": "4147",
+      "name": "Samaje Perine",
+      "position": "RB",
+      "team": "CIN",
       "injury_status": null,
-      "adds_48h": 143244
-    },
-    {
-      "player_id": "8121",
-      "name": "Romeo Doubs",
-      "position": "WR",
-      "team": "NE",
-      "injury_status": "IR",
-      "adds_48h": 128376
+      "adds_48h": 225396
     },
     {
       "player_id": "13545",
@@ -662,10 +622,79 @@
       "position": "K",
       "team": "GB",
       "injury_status": null,
-      "adds_48h": 126288
+      "adds_48h": 200168
+    },
+    {
+      "player_id": "8121",
+      "name": "Romeo Doubs",
+      "position": "WR",
+      "team": "NE",
+      "injury_status": "IR",
+      "adds_48h": 193768
+    },
+    {
+      "player_id": "6650",
+      "name": "Chase McLaughlin",
+      "position": "K",
+      "team": "TB",
+      "injury_status": null,
+      "adds_48h": 192816
+    },
+    {
+      "player_id": "GB",
+      "name": "Green Bay Packers",
+      "position": "DEF",
+      "team": "GB",
+      "injury_status": null,
+      "adds_48h": 190953
+    },
+    {
+      "player_id": "4663",
+      "name": "Austin Ekeler",
+      "position": "RB",
+      "team": "WAS",
+      "injury_status": "Questionable",
+      "adds_48h": 182944
+    },
+    {
+      "player_id": "WAS",
+      "name": "Washington Commanders",
+      "position": "DEF",
+      "team": "WAS",
+      "injury_status": null,
+      "adds_48h": 179627
     }
   ],
   "transactions": [
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "created": "2026-12-02T14:25:59.941000+00:00",
+      "teams": [
+        "I didn’t hear the bell"
+      ],
+      "adds": [
+        {
+          "player_id": "CIN",
+          "name": "Cincinnati Bengals",
+          "position": "DEF",
+          "team": "CIN",
+          "injury_status": null,
+          "to": "I didn’t hear the bell"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "5859",
+          "name": "A.J. Brown",
+          "position": "WR",
+          "team": "NE",
+          "injury_status": "IR",
+          "from": "I didn’t hear the bell"
+        }
+      ],
+      "waiver_bid": null
+    },
     {
       "type": "free_agent",
       "status": "complete",
