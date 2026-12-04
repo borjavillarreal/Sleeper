@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-03T14:29:07+00:00",
+  "generated_at": "2026-12-04T20:19:08+00:00",
   "league_id": "1394777298468618240",
   "season": "2026",
   "week": 13,
@@ -60,20 +60,20 @@
         "points_last_week": 11.1
       },
       {
-        "player_id": "3198",
-        "name": "Derrick Henry",
-        "position": "RB",
-        "team": "BAL",
+        "player_id": "13394",
+        "name": "Josh Cameron",
+        "position": "WR",
+        "team": "JAX",
         "injury_status": null,
-        "points_last_week": 9.6
+        "points_last_week": null
       },
       {
-        "player_id": "8146",
-        "name": "Garrett Wilson",
+        "player_id": "9756",
+        "name": "Jordan Addison",
         "position": "WR",
-        "team": "NYJ",
-        "injury_status": null,
-        "points_last_week": 11.4
+        "team": "MIN",
+        "injury_status": "Questionable",
+        "points_last_week": 0.0
       },
       {
         "player_id": "13833",
@@ -190,14 +190,6 @@
         "points_last_week": 0.0
       },
       {
-        "player_id": "13276",
-        "name": "Omar Cooper Jr.",
-        "position": "WR",
-        "team": "NYJ",
-        "injury_status": "Out",
-        "points_last_week": 0.0
-      },
-      {
         "player_id": "8183",
         "name": "Brock Purdy",
         "position": "QB",
@@ -220,6 +212,14 @@
         "team": "MIN",
         "injury_status": "Questionable",
         "points_last_week": 0.0
+      },
+      {
+        "player_id": "13394",
+        "name": "Josh Cameron",
+        "position": "WR",
+        "team": "JAX",
+        "injury_status": null,
+        "points_last_week": null
       }
     ],
     "injured_reserve": [
@@ -231,7 +231,7 @@
         "injury_status": "IR"
       }
     ],
-    "points_this_week": 0.0
+    "points_this_week": 27.6
   },
   "opponent": {
     "roster_id": 4,
@@ -257,12 +257,12 @@
         "points_last_week": 44.0
       },
       {
-        "player_id": "5850",
-        "name": "Josh Jacobs",
+        "player_id": "8408",
+        "name": "Jordan Mason",
         "position": "RB",
-        "team": "GB",
-        "injury_status": "Questionable",
-        "points_last_week": 0.0
+        "team": "MIN",
+        "injury_status": null,
+        "points_last_week": 13.5
       },
       {
         "player_id": "6786",
@@ -465,36 +465,20 @@
   "free_agents_total": 3078,
   "trending_free_agents": [
     {
+      "player_id": "9506",
+      "name": "Sean Tucker",
+      "position": "RB",
+      "team": "TB",
+      "injury_status": null,
+      "adds_48h": 1288818
+    },
+    {
       "player_id": "13322",
       "name": "Sam Roush",
       "position": "TE",
       "team": "CHI",
       "injury_status": null,
-      "adds_48h": 2921128
-    },
-    {
-      "player_id": "11562",
-      "name": "Spencer Rattler",
-      "position": "QB",
-      "team": "NO",
-      "injury_status": null,
-      "adds_48h": 1469776
-    },
-    {
-      "player_id": "13285",
-      "name": "Malachi Fields",
-      "position": "WR",
-      "team": "NYG",
-      "injury_status": null,
-      "adds_48h": 1415080
-    },
-    {
-      "player_id": "12524",
-      "name": "Shedeur Sanders",
-      "position": "QB",
-      "team": "CLE",
-      "injury_status": null,
-      "adds_48h": 1001696
+      "adds_48h": 641739
     },
     {
       "player_id": "1433",
@@ -502,23 +486,7 @@
       "position": "K",
       "team": "LAR",
       "injury_status": null,
-      "adds_48h": 843168
-    },
-    {
-      "player_id": "12540",
-      "name": "Chimere Dike",
-      "position": "WR",
-      "team": "TEN",
-      "injury_status": "Questionable",
-      "adds_48h": 810297
-    },
-    {
-      "player_id": "6783",
-      "name": "Jerry Jeudy",
-      "position": "WR",
-      "team": "CLE",
-      "injury_status": "Questionable",
-      "adds_48h": 676899
+      "adds_48h": 529032
     },
     {
       "player_id": "11603",
@@ -526,7 +494,15 @@
       "position": "TE",
       "team": "SEA",
       "injury_status": null,
-      "adds_48h": 636936
+      "adds_48h": 403926
+    },
+    {
+      "player_id": "13285",
+      "name": "Malachi Fields",
+      "position": "WR",
+      "team": "NYG",
+      "injury_status": null,
+      "adds_48h": 390180
     },
     {
       "player_id": "1264",
@@ -534,7 +510,23 @@
       "position": "K",
       "team": "KC",
       "injury_status": null,
-      "adds_48h": 457818
+      "adds_48h": 322812
+    },
+    {
+      "player_id": "12540",
+      "name": "Chimere Dike",
+      "position": "WR",
+      "team": "TEN",
+      "injury_status": "Out",
+      "adds_48h": 299394
+    },
+    {
+      "player_id": "11562",
+      "name": "Spencer Rattler",
+      "position": "QB",
+      "team": "NO",
+      "injury_status": null,
+      "adds_48h": 247496
     },
     {
       "player_id": "8135",
@@ -542,31 +534,23 @@
       "position": "WR",
       "team": "WAS",
       "injury_status": "Questionable",
-      "adds_48h": 438270
-    },
-    {
-      "player_id": "9506",
-      "name": "Sean Tucker",
-      "position": "RB",
-      "team": "TB",
-      "injury_status": null,
-      "adds_48h": 419490
+      "adds_48h": 245266
     },
     {
       "player_id": "4039",
       "name": "Cooper Kupp",
       "position": "WR",
       "team": "SEA",
-      "injury_status": null,
-      "adds_48h": 384216
+      "injury_status": "Questionable",
+      "adds_48h": 239442
     },
     {
-      "player_id": "11577",
-      "name": "Will Shipley",
-      "position": "RB",
-      "team": "PHI",
-      "injury_status": "Questionable",
-      "adds_48h": 373014
+      "player_id": "12524",
+      "name": "Shedeur Sanders",
+      "position": "QB",
+      "team": "CLE",
+      "injury_status": null,
+      "adds_48h": 215888
     },
     {
       "player_id": "11834",
@@ -574,87 +558,15 @@
       "position": "WR",
       "team": "NO",
       "injury_status": null,
-      "adds_48h": 320698
+      "adds_48h": 213710
     },
     {
-      "player_id": "13394",
-      "name": "Josh Cameron",
+      "player_id": "6783",
+      "name": "Jerry Jeudy",
       "position": "WR",
-      "team": "JAX",
-      "injury_status": null,
-      "adds_48h": 299228
-    },
-    {
-      "player_id": "13968",
-      "name": "Drew Stevens",
-      "position": "K",
-      "team": "WAS",
-      "injury_status": null,
-      "adds_48h": 291098
-    },
-    {
-      "player_id": "SF",
-      "name": "San Francisco 49ers",
-      "position": "DEF",
-      "team": "SF",
-      "injury_status": null,
-      "adds_48h": 277224
-    },
-    {
-      "player_id": "7812",
-      "name": "Simi Fehoko",
-      "position": "WR",
-      "team": "ARI",
-      "injury_status": null,
-      "adds_48h": 259752
-    },
-    {
-      "player_id": "4147",
-      "name": "Samaje Perine",
-      "position": "RB",
-      "team": "CIN",
-      "injury_status": null,
-      "adds_48h": 225396
-    },
-    {
-      "player_id": "13545",
-      "name": "Trey Smack",
-      "position": "K",
-      "team": "GB",
-      "injury_status": null,
-      "adds_48h": 200168
-    },
-    {
-      "player_id": "8121",
-      "name": "Romeo Doubs",
-      "position": "WR",
-      "team": "NE",
-      "injury_status": "IR",
-      "adds_48h": 193768
-    },
-    {
-      "player_id": "6650",
-      "name": "Chase McLaughlin",
-      "position": "K",
-      "team": "TB",
-      "injury_status": null,
-      "adds_48h": 192816
-    },
-    {
-      "player_id": "GB",
-      "name": "Green Bay Packers",
-      "position": "DEF",
-      "team": "GB",
-      "injury_status": null,
-      "adds_48h": 190953
-    },
-    {
-      "player_id": "4663",
-      "name": "Austin Ekeler",
-      "position": "RB",
-      "team": "WAS",
+      "team": "CLE",
       "injury_status": "Questionable",
-      "adds_48h": 182944
+      "adds_48h": 204498
     },
     {
       "player_id": "WAS",
@@ -662,10 +574,156 @@
       "position": "DEF",
       "team": "WAS",
       "injury_status": null,
-      "adds_48h": 179627
+      "adds_48h": 198268
+    },
+    {
+      "player_id": "6650",
+      "name": "Chase McLaughlin",
+      "position": "K",
+      "team": "TB",
+      "injury_status": null,
+      "adds_48h": 191904
+    },
+    {
+      "player_id": "6130",
+      "name": "Devin Singletary",
+      "position": "RB",
+      "team": "NYG",
+      "injury_status": null,
+      "adds_48h": 191034
+    },
+    {
+      "player_id": "12489",
+      "name": "RJ Harvey",
+      "position": "RB",
+      "team": "DEN",
+      "injury_status": "IR",
+      "adds_48h": 179212
+    },
+    {
+      "player_id": "13545",
+      "name": "Trey Smack",
+      "position": "K",
+      "team": "GB",
+      "injury_status": null,
+      "adds_48h": 173292
+    },
+    {
+      "player_id": "3271",
+      "name": "Tyler Higbee",
+      "position": "TE",
+      "team": "LAR",
+      "injury_status": null,
+      "adds_48h": 172323
+    },
+    {
+      "player_id": "7812",
+      "name": "Simi Fehoko",
+      "position": "WR",
+      "team": "ARI",
+      "injury_status": null,
+      "adds_48h": 160872
+    },
+    {
+      "player_id": "9225",
+      "name": "Tank Bigsby",
+      "position": "RB",
+      "team": "PHI",
+      "injury_status": "IR",
+      "adds_48h": 150276
+    },
+    {
+      "player_id": "11648",
+      "name": "Kedon Slovis",
+      "position": "QB",
+      "team": "ARI",
+      "injury_status": null,
+      "adds_48h": 146330
+    },
+    {
+      "player_id": "4147",
+      "name": "Samaje Perine",
+      "position": "RB",
+      "team": "CIN",
+      "injury_status": null,
+      "adds_48h": 124516
+    },
+    {
+      "player_id": "13968",
+      "name": "Drew Stevens",
+      "position": "K",
+      "team": "WAS",
+      "injury_status": null,
+      "adds_48h": 117066
+    },
+    {
+      "player_id": "8205",
+      "name": "Isiah Pacheco",
+      "position": "RB",
+      "team": "DET",
+      "injury_status": "IR",
+      "adds_48h": 113312
     }
   ],
   "transactions": [
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "created": "2026-12-04T10:42:16.063000+00:00",
+      "teams": [
+        "Inappropriate Touchdowns"
+      ],
+      "adds": [
+        {
+          "player_id": "13394",
+          "name": "Josh Cameron",
+          "position": "WR",
+          "team": "JAX",
+          "injury_status": null,
+          "to": "Inappropriate Touchdowns"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "13276",
+          "name": "Omar Cooper Jr.",
+          "position": "WR",
+          "team": "NYJ",
+          "injury_status": "Out",
+          "from": "Inappropriate Touchdowns"
+        }
+      ],
+      "waiver_bid": null
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "created": "2026-12-04T03:06:37.363000+00:00",
+      "teams": [
+        "andrelqtcome"
+      ],
+      "adds": [
+        {
+          "player_id": "SF",
+          "name": "San Francisco 49ers",
+          "position": "DEF",
+          "team": "SF",
+          "injury_status": null,
+          "to": "andrelqtcome"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "NE",
+          "name": "New England Patriots",
+          "position": "DEF",
+          "team": "NE",
+          "injury_status": null,
+          "from": "andrelqtcome"
+        }
+      ],
+      "waiver_bid": null
+    },
     {
       "type": "free_agent",
       "status": "complete",
