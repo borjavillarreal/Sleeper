@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T20:19:08+00:00",
+  "generated_at": "2026-12-05T19:52:33+00:00",
   "league_id": "1394777298468618240",
   "season": "2026",
   "week": 13,
@@ -32,7 +32,7 @@
         "name": "Bhayshul Tuten",
         "position": "RB",
         "team": "JAX",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "points_last_week": 0.0
       },
       {
@@ -186,7 +186,7 @@
         "name": "Bhayshul Tuten",
         "position": "RB",
         "team": "JAX",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "points_last_week": 0.0
       },
       {
@@ -465,12 +465,20 @@
   "free_agents_total": 3078,
   "trending_free_agents": [
     {
+      "player_id": "6130",
+      "name": "Devin Singletary",
+      "position": "RB",
+      "team": "NYG",
+      "injury_status": null,
+      "adds_48h": 1520406
+    },
+    {
       "player_id": "9506",
       "name": "Sean Tucker",
       "position": "RB",
       "team": "TB",
       "injury_status": null,
-      "adds_48h": 1288818
+      "adds_48h": 909261
     },
     {
       "player_id": "13322",
@@ -478,15 +486,7 @@
       "position": "TE",
       "team": "CHI",
       "injury_status": null,
-      "adds_48h": 641739
-    },
-    {
-      "player_id": "1433",
-      "name": "Brandon McManus",
-      "position": "K",
-      "team": "LAR",
-      "injury_status": null,
-      "adds_48h": 529032
+      "adds_48h": 343665
     },
     {
       "player_id": "11603",
@@ -494,7 +494,7 @@
       "position": "TE",
       "team": "SEA",
       "injury_status": null,
-      "adds_48h": 403926
+      "adds_48h": 324354
     },
     {
       "player_id": "13285",
@@ -502,55 +502,23 @@
       "position": "WR",
       "team": "NYG",
       "injury_status": null,
-      "adds_48h": 390180
-    },
-    {
-      "player_id": "1264",
-      "name": "Justin Tucker",
-      "position": "K",
-      "team": "KC",
-      "injury_status": null,
-      "adds_48h": 322812
-    },
-    {
-      "player_id": "12540",
-      "name": "Chimere Dike",
-      "position": "WR",
-      "team": "TEN",
-      "injury_status": "Out",
-      "adds_48h": 299394
-    },
-    {
-      "player_id": "11562",
-      "name": "Spencer Rattler",
-      "position": "QB",
-      "team": "NO",
-      "injury_status": null,
-      "adds_48h": 247496
+      "adds_48h": 260815
     },
     {
       "player_id": "8135",
       "name": "Treylon Burks",
       "position": "WR",
       "team": "WAS",
-      "injury_status": "Questionable",
-      "adds_48h": 245266
-    },
-    {
-      "player_id": "4039",
-      "name": "Cooper Kupp",
-      "position": "WR",
-      "team": "SEA",
-      "injury_status": "Questionable",
-      "adds_48h": 239442
-    },
-    {
-      "player_id": "12524",
-      "name": "Shedeur Sanders",
-      "position": "QB",
-      "team": "CLE",
       "injury_status": null,
-      "adds_48h": 215888
+      "adds_48h": 254254
+    },
+    {
+      "player_id": "1433",
+      "name": "Brandon McManus",
+      "position": "K",
+      "team": "LAR",
+      "injury_status": null,
+      "adds_48h": 250368
     },
     {
       "player_id": "11834",
@@ -558,23 +526,7 @@
       "position": "WR",
       "team": "NO",
       "injury_status": null,
-      "adds_48h": 213710
-    },
-    {
-      "player_id": "6783",
-      "name": "Jerry Jeudy",
-      "position": "WR",
-      "team": "CLE",
-      "injury_status": "Questionable",
-      "adds_48h": 204498
-    },
-    {
-      "player_id": "WAS",
-      "name": "Washington Commanders",
-      "position": "DEF",
-      "team": "WAS",
-      "injury_status": null,
-      "adds_48h": 198268
+      "adds_48h": 187229
     },
     {
       "player_id": "6650",
@@ -582,23 +534,23 @@
       "position": "K",
       "team": "TB",
       "injury_status": null,
-      "adds_48h": 191904
+      "adds_48h": 167352
     },
     {
-      "player_id": "6130",
-      "name": "Devin Singletary",
-      "position": "RB",
-      "team": "NYG",
+      "player_id": "1264",
+      "name": "Justin Tucker",
+      "position": "K",
+      "team": "KC",
       "injury_status": null,
-      "adds_48h": 191034
+      "adds_48h": 155976
     },
     {
-      "player_id": "12489",
-      "name": "RJ Harvey",
-      "position": "RB",
-      "team": "DEN",
-      "injury_status": "IR",
-      "adds_48h": 179212
+      "player_id": "WAS",
+      "name": "Washington Commanders",
+      "position": "DEF",
+      "team": "WAS",
+      "injury_status": null,
+      "adds_48h": 146741
     },
     {
       "player_id": "13545",
@@ -606,15 +558,7 @@
       "position": "K",
       "team": "GB",
       "injury_status": null,
-      "adds_48h": 173292
-    },
-    {
-      "player_id": "3271",
-      "name": "Tyler Higbee",
-      "position": "TE",
-      "team": "LAR",
-      "injury_status": null,
-      "adds_48h": 172323
+      "adds_48h": 140416
     },
     {
       "player_id": "7812",
@@ -622,7 +566,63 @@
       "position": "WR",
       "team": "ARI",
       "injury_status": null,
-      "adds_48h": 160872
+      "adds_48h": 137440
+    },
+    {
+      "player_id": "12524",
+      "name": "Shedeur Sanders",
+      "position": "QB",
+      "team": "CLE",
+      "injury_status": null,
+      "adds_48h": 136064
+    },
+    {
+      "player_id": "4039",
+      "name": "Cooper Kupp",
+      "position": "WR",
+      "team": "SEA",
+      "injury_status": "Questionable",
+      "adds_48h": 129000
+    },
+    {
+      "player_id": "11562",
+      "name": "Spencer Rattler",
+      "position": "QB",
+      "team": "NO",
+      "injury_status": null,
+      "adds_48h": 127632
+    },
+    {
+      "player_id": "12540",
+      "name": "Chimere Dike",
+      "position": "WR",
+      "team": "TEN",
+      "injury_status": "Out",
+      "adds_48h": 122859
+    },
+    {
+      "player_id": "6783",
+      "name": "Jerry Jeudy",
+      "position": "WR",
+      "team": "CLE",
+      "injury_status": null,
+      "adds_48h": 120717
+    },
+    {
+      "player_id": "12492",
+      "name": "Pat Bryant",
+      "position": "WR",
+      "team": "DEN",
+      "injury_status": null,
+      "adds_48h": 107784
+    },
+    {
+      "player_id": "12489",
+      "name": "RJ Harvey",
+      "position": "RB",
+      "team": "DEN",
+      "injury_status": "IR",
+      "adds_48h": 105424
     },
     {
       "player_id": "9225",
@@ -630,15 +630,7 @@
       "position": "RB",
       "team": "PHI",
       "injury_status": "IR",
-      "adds_48h": 150276
-    },
-    {
-      "player_id": "11648",
-      "name": "Kedon Slovis",
-      "position": "QB",
-      "team": "ARI",
-      "injury_status": null,
-      "adds_48h": 146330
+      "adds_48h": 103593
     },
     {
       "player_id": "4147",
@@ -646,23 +638,31 @@
       "position": "RB",
       "team": "CIN",
       "injury_status": null,
-      "adds_48h": 124516
+      "adds_48h": 90460
     },
     {
-      "player_id": "13968",
-      "name": "Drew Stevens",
-      "position": "K",
-      "team": "WAS",
+      "player_id": "3271",
+      "name": "Tyler Higbee",
+      "position": "TE",
+      "team": "LAR",
       "injury_status": null,
-      "adds_48h": 117066
+      "adds_48h": 89784
     },
     {
-      "player_id": "8205",
-      "name": "Isiah Pacheco",
-      "position": "RB",
-      "team": "DET",
+      "player_id": "8121",
+      "name": "Romeo Doubs",
+      "position": "WR",
+      "team": "NE",
       "injury_status": "IR",
-      "adds_48h": 113312
+      "adds_48h": 77704
+    },
+    {
+      "player_id": "11648",
+      "name": "Kedon Slovis",
+      "position": "QB",
+      "team": "ARI",
+      "injury_status": null,
+      "adds_48h": 75874
     }
   ],
   "transactions": [
