@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T19:52:18+00:00",
+  "generated_at": "2026-12-08T01:16:44+00:00",
   "league_id": "1394777298468618240",
   "season": "2026",
   "week": 13,
@@ -231,7 +231,7 @@
         "injury_status": "IR"
       }
     ],
-    "points_this_week": 61.1
+    "points_this_week": 99.52
   },
   "opponent": {
     "roster_id": 4,
@@ -335,7 +335,7 @@
         "name": "Caleb Williams",
         "position": "QB",
         "team": "CHI",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "points_last_week": 29.3
       },
       {
@@ -460,7 +460,7 @@
         "injury_status": "Out"
       }
     ],
-    "points_this_week": 11.6
+    "points_this_week": 90.4
   },
   "free_agents_total": 3077,
   "trending_free_agents": [
@@ -470,63 +470,7 @@
       "position": "RB",
       "team": "NYG",
       "injury_status": null,
-      "adds_48h": 2627820
-    },
-    {
-      "player_id": "9506",
-      "name": "Sean Tucker",
-      "position": "RB",
-      "team": "TB",
-      "injury_status": null,
-      "adds_48h": 454248
-    },
-    {
-      "player_id": "11603",
-      "name": "AJ Barner",
-      "position": "TE",
-      "team": "SEA",
-      "injury_status": null,
-      "adds_48h": 358620
-    },
-    {
-      "player_id": "4039",
-      "name": "Cooper Kupp",
-      "position": "WR",
-      "team": "SEA",
-      "injury_status": null,
-      "adds_48h": 316350
-    },
-    {
-      "player_id": "8135",
-      "name": "Treylon Burks",
-      "position": "WR",
-      "team": "WAS",
-      "injury_status": null,
-      "adds_48h": 302372
-    },
-    {
-      "player_id": "13322",
-      "name": "Sam Roush",
-      "position": "TE",
-      "team": "CHI",
-      "injury_status": null,
-      "adds_48h": 228403
-    },
-    {
-      "player_id": "11834",
-      "name": "Devaughn Vele",
-      "position": "WR",
-      "team": "NO",
-      "injury_status": null,
-      "adds_48h": 222845
-    },
-    {
-      "player_id": "6783",
-      "name": "Jerry Jeudy",
-      "position": "WR",
-      "team": "CLE",
-      "injury_status": null,
-      "adds_48h": 202230
+      "adds_48h": 894753
     },
     {
       "player_id": "12492",
@@ -534,71 +478,23 @@
       "position": "WR",
       "team": "DEN",
       "injury_status": null,
-      "adds_48h": 190424
+      "adds_48h": 566576
     },
     {
-      "player_id": "8121",
-      "name": "Romeo Doubs",
-      "position": "WR",
-      "team": "NE",
-      "injury_status": "Questionable",
-      "adds_48h": 182984
-    },
-    {
-      "player_id": "13285",
-      "name": "Malachi Fields",
-      "position": "WR",
-      "team": "NYG",
-      "injury_status": null,
-      "adds_48h": 175355
-    },
-    {
-      "player_id": "2359",
-      "name": "Ameer Abdullah",
+      "player_id": "11729",
+      "name": "Sione Vaki",
       "position": "RB",
-      "team": "JAX",
+      "team": "DET",
       "injury_status": null,
-      "adds_48h": 165249
+      "adds_48h": 529781
     },
     {
-      "player_id": "7812",
-      "name": "Simi Fehoko",
+      "player_id": "4039",
+      "name": "Cooper Kupp",
       "position": "WR",
-      "team": "ARI",
+      "team": "SEA",
       "injury_status": null,
-      "adds_48h": 159080
-    },
-    {
-      "player_id": "13545",
-      "name": "Trey Smack",
-      "position": "K",
-      "team": "GB",
-      "injury_status": null,
-      "adds_48h": 139684
-    },
-    {
-      "player_id": "WAS",
-      "name": "Washington Commanders",
-      "position": "DEF",
-      "team": "WAS",
-      "injury_status": null,
-      "adds_48h": 135667
-    },
-    {
-      "player_id": "13299",
-      "name": "Nate Boerkircher",
-      "position": "TE",
-      "team": "JAX",
-      "injury_status": null,
-      "adds_48h": 120356
-    },
-    {
-      "player_id": "12502",
-      "name": "Gunnar Helm",
-      "position": "TE",
-      "team": "TEN",
-      "injury_status": null,
-      "adds_48h": 120071
+      "adds_48h": 400662
     },
     {
       "player_id": "12524",
@@ -606,7 +502,47 @@
       "position": "QB",
       "team": "CLE",
       "injury_status": null,
-      "adds_48h": 115504
+      "adds_48h": 271472
+    },
+    {
+      "player_id": "11603",
+      "name": "AJ Barner",
+      "position": "TE",
+      "team": "SEA",
+      "injury_status": null,
+      "adds_48h": 265644
+    },
+    {
+      "player_id": "11834",
+      "name": "Devaughn Vele",
+      "position": "WR",
+      "team": "NO",
+      "injury_status": null,
+      "adds_48h": 160909
+    },
+    {
+      "player_id": "6783",
+      "name": "Jerry Jeudy",
+      "position": "WR",
+      "team": "CLE",
+      "injury_status": null,
+      "adds_48h": 146682
+    },
+    {
+      "player_id": "9506",
+      "name": "Sean Tucker",
+      "position": "RB",
+      "team": "TB",
+      "injury_status": null,
+      "adds_48h": 143505
+    },
+    {
+      "player_id": "8121",
+      "name": "Romeo Doubs",
+      "position": "WR",
+      "team": "NE",
+      "injury_status": null,
+      "adds_48h": 131432
     },
     {
       "player_id": "2747",
@@ -614,39 +550,95 @@
       "position": "K",
       "team": "SEA",
       "injury_status": null,
-      "adds_48h": 110775
+      "adds_48h": 123605
     },
     {
-      "player_id": "4663",
-      "name": "Austin Ekeler",
-      "position": "RB",
+      "player_id": "13421",
+      "name": "Eli Raridon",
+      "position": "TE",
+      "team": "NE",
+      "injury_status": null,
+      "adds_48h": 118860
+    },
+    {
+      "player_id": "13545",
+      "name": "Trey Smack",
+      "position": "K",
+      "team": "GB",
+      "injury_status": null,
+      "adds_48h": 112712
+    },
+    {
+      "player_id": "8135",
+      "name": "Treylon Burks",
+      "position": "WR",
       "team": "WAS",
       "injury_status": null,
-      "adds_48h": 100108
+      "adds_48h": 110866
     },
     {
-      "player_id": "4147",
-      "name": "Samaje Perine",
+      "player_id": "13322",
+      "name": "Sam Roush",
+      "position": "TE",
+      "team": "CHI",
+      "injury_status": null,
+      "adds_48h": 109284
+    },
+    {
+      "player_id": "8205",
+      "name": "Isiah Pacheco",
       "position": "RB",
+      "team": "DET",
+      "injury_status": "IR",
+      "adds_48h": 106272
+    },
+    {
+      "player_id": "2505",
+      "name": "Darren Waller",
+      "position": "TE",
+      "team": "CAR",
+      "injury_status": null,
+      "adds_48h": 103023
+    },
+    {
+      "player_id": "7812",
+      "name": "Simi Fehoko",
+      "position": "WR",
+      "team": "ARI",
+      "injury_status": null,
+      "adds_48h": 96744
+    },
+    {
+      "player_id": "2359",
+      "name": "Ameer Abdullah",
+      "position": "RB",
+      "team": "JAX",
+      "injury_status": null,
+      "adds_48h": 93627
+    },
+    {
+      "player_id": "CLE",
+      "name": "Cleveland Browns",
+      "position": "DEF",
+      "team": "CLE",
+      "injury_status": null,
+      "adds_48h": 91049
+    },
+    {
+      "player_id": "WAS",
+      "name": "Washington Commanders",
+      "position": "DEF",
+      "team": "WAS",
+      "injury_status": null,
+      "adds_48h": 89306
+    },
+    {
+      "player_id": "10226",
+      "name": "Andrei Iosivas",
+      "position": "WR",
       "team": "CIN",
       "injury_status": null,
-      "adds_48h": 90512
-    },
-    {
-      "player_id": "11562",
-      "name": "Spencer Rattler",
-      "position": "QB",
-      "team": "NO",
-      "injury_status": null,
-      "adds_48h": 90008
-    },
-    {
-      "player_id": "1339",
-      "name": "Zach Ertz",
-      "position": "TE",
-      "team": "PHI",
-      "injury_status": null,
-      "adds_48h": 87732
+      "adds_48h": 80361
     },
     {
       "player_id": "12489",
@@ -654,15 +646,23 @@
       "position": "RB",
       "team": "DEN",
       "injury_status": null,
-      "adds_48h": 86504
+      "adds_48h": 80196
     },
     {
-      "player_id": "9225",
-      "name": "Tank Bigsby",
-      "position": "RB",
+      "player_id": "1339",
+      "name": "Zach Ertz",
+      "position": "TE",
       "team": "PHI",
-      "injury_status": "IR",
-      "adds_48h": 82152
+      "injury_status": null,
+      "adds_48h": 70497
+    },
+    {
+      "player_id": "4195",
+      "name": "Jake Elliott",
+      "position": "K",
+      "team": "PHI",
+      "injury_status": null,
+      "adds_48h": 68677
     }
   ],
   "transactions": [
