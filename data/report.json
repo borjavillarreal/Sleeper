@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T23:06:51+00:00",
+  "generated_at": "2026-12-10T02:24:39+00:00",
   "league_id": "1394777298468618240",
   "season": "2026",
   "week": 14,
@@ -28,12 +28,12 @@
         "points_last_week": 16.3
       },
       {
-        "player_id": "12490",
-        "name": "Bhayshul Tuten",
+        "player_id": "12474",
+        "name": "Woody Marks",
         "position": "RB",
-        "team": "JAX",
-        "injury_status": "Out",
-        "points_last_week": 0.0
+        "team": "HOU",
+        "injury_status": null,
+        "points_last_week": 7.9
       },
       {
         "player_id": "10229",
@@ -48,7 +48,7 @@
         "name": "Malik Nabers",
         "position": "WR",
         "team": "NYG",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "points_last_week": 4.7
       },
       {
@@ -162,7 +162,7 @@
         "name": "Jordan Addison",
         "position": "WR",
         "team": "MIN",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "points_last_week": 6.1
       },
       {
@@ -170,7 +170,7 @@
         "name": "Malik Nabers",
         "position": "WR",
         "team": "NYG",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "points_last_week": 4.7
       },
       {
@@ -194,7 +194,7 @@
         "name": "Bhayshul Tuten",
         "position": "RB",
         "team": "JAX",
-        "injury_status": "Out",
+        "injury_status": "Questionable",
         "points_last_week": 0.0
       },
       {
@@ -301,7 +301,7 @@
         "name": "KC Concepcion Jr.",
         "position": "WR",
         "team": "CLE",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "points_last_week": 17.4
       },
       {
@@ -343,7 +343,7 @@
         "name": "KC Concepcion Jr.",
         "position": "WR",
         "team": "CLE",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "points_last_week": 17.4
       },
       {
@@ -449,28 +449,12 @@
   "free_agents_total": 3077,
   "trending_free_agents": [
     {
-      "player_id": "11729",
-      "name": "Sione Vaki",
-      "position": "RB",
-      "team": "DET",
-      "injury_status": null,
-      "adds_48h": 1618435
-    },
-    {
-      "player_id": "CLE",
-      "name": "Cleveland Browns",
-      "position": "DEF",
-      "team": "CLE",
-      "injury_status": null,
-      "adds_48h": 1002218
-    },
-    {
       "player_id": "12524",
       "name": "Shedeur Sanders",
       "position": "QB",
       "team": "CLE",
       "injury_status": null,
-      "adds_48h": 679544
+      "adds_48h": 1103488
     },
     {
       "player_id": "6083",
@@ -478,31 +462,15 @@
       "position": "K",
       "team": "LV",
       "injury_status": null,
-      "adds_48h": 400825
+      "adds_48h": 956020
     },
     {
       "player_id": "2505",
       "name": "Darren Waller",
       "position": "TE",
       "team": "CAR",
-      "injury_status": null,
-      "adds_48h": 356796
-    },
-    {
-      "player_id": "13269",
-      "name": "Fernando Mendoza",
-      "position": "QB",
-      "team": "LV",
-      "injury_status": null,
-      "adds_48h": 296464
-    },
-    {
-      "player_id": "8205",
-      "name": "Isiah Pacheco",
-      "position": "RB",
-      "team": "DET",
-      "injury_status": "IR",
-      "adds_48h": 258192
+      "injury_status": "Questionable",
+      "adds_48h": 849618
     },
     {
       "player_id": "LV",
@@ -510,15 +478,15 @@
       "position": "DEF",
       "team": "LV",
       "injury_status": null,
-      "adds_48h": 221952
+      "adds_48h": 646482
     },
     {
-      "player_id": "11603",
-      "name": "AJ Barner",
-      "position": "TE",
-      "team": "SEA",
-      "injury_status": null,
-      "adds_48h": 208764
+      "player_id": "8205",
+      "name": "Isiah Pacheco",
+      "position": "RB",
+      "team": "DET",
+      "injury_status": "IR",
+      "adds_48h": 638184
     },
     {
       "player_id": "13421",
@@ -526,31 +494,7 @@
       "position": "TE",
       "team": "NE",
       "injury_status": null,
-      "adds_48h": 198149
-    },
-    {
-      "player_id": "11834",
-      "name": "Devaughn Vele",
-      "position": "WR",
-      "team": "NO",
-      "injury_status": null,
-      "adds_48h": 151725
-    },
-    {
-      "player_id": "9482",
-      "name": "Michael Mayer",
-      "position": "TE",
-      "team": "LV",
-      "injury_status": null,
-      "adds_48h": 114021
-    },
-    {
-      "player_id": "9228",
-      "name": "Bryce Young",
-      "position": "QB",
-      "team": "CAR",
-      "injury_status": null,
-      "adds_48h": 112944
+      "adds_48h": 364721
     },
     {
       "player_id": "1264",
@@ -558,31 +502,15 @@
       "position": "K",
       "team": "KC",
       "injury_status": null,
-      "adds_48h": 112884
+      "adds_48h": 273216
     },
     {
-      "player_id": "5995",
-      "name": "Justice Hill",
-      "position": "RB",
-      "team": "BAL",
-      "injury_status": null,
-      "adds_48h": 101061
-    },
-    {
-      "player_id": "8111",
-      "name": "Cade Otton",
-      "position": "TE",
-      "team": "TB",
-      "injury_status": null,
-      "adds_48h": 98472
-    },
-    {
-      "player_id": "13296",
-      "name": "Caleb Douglas",
+      "player_id": "11834",
+      "name": "Devaughn Vele",
       "position": "WR",
-      "team": "MIA",
+      "team": "NO",
       "injury_status": null,
-      "adds_48h": 92560
+      "adds_48h": 273007
     },
     {
       "player_id": "12520",
@@ -590,7 +518,39 @@
       "position": "WR",
       "team": "TEN",
       "injury_status": null,
-      "adds_48h": 86122
+      "adds_48h": 260250
+    },
+    {
+      "player_id": "9482",
+      "name": "Michael Mayer",
+      "position": "TE",
+      "team": "LV",
+      "injury_status": null,
+      "adds_48h": 227178
+    },
+    {
+      "player_id": "9228",
+      "name": "Bryce Young",
+      "position": "QB",
+      "team": "CAR",
+      "injury_status": null,
+      "adds_48h": 221992
+    },
+    {
+      "player_id": "13296",
+      "name": "Caleb Douglas",
+      "position": "WR",
+      "team": "MIA",
+      "injury_status": null,
+      "adds_48h": 202584
+    },
+    {
+      "player_id": "5995",
+      "name": "Justice Hill",
+      "position": "RB",
+      "team": "BAL",
+      "injury_status": null,
+      "adds_48h": 196542
     },
     {
       "player_id": "12185",
@@ -598,15 +558,79 @@
       "position": "K",
       "team": "IND",
       "injury_status": null,
-      "adds_48h": 80376
+      "adds_48h": 186018
     },
     {
-      "player_id": "4039",
-      "name": "Cooper Kupp",
-      "position": "WR",
-      "team": "SEA",
+      "player_id": "8111",
+      "name": "Cade Otton",
+      "position": "TE",
+      "team": "TB",
       "injury_status": null,
-      "adds_48h": 71286
+      "adds_48h": 178620
+    },
+    {
+      "player_id": "5119",
+      "name": "Jason Sanders",
+      "position": "K",
+      "team": "NYJ",
+      "injury_status": null,
+      "adds_48h": 150860
+    },
+    {
+      "player_id": "3271",
+      "name": "Tyler Higbee",
+      "position": "TE",
+      "team": "LAR",
+      "injury_status": null,
+      "adds_48h": 146799
+    },
+    {
+      "player_id": "829",
+      "name": "Andy Dalton",
+      "position": "QB",
+      "team": "ATL",
+      "injury_status": null,
+      "adds_48h": 131324
+    },
+    {
+      "player_id": "4177",
+      "name": "Mack Hollins",
+      "position": "WR",
+      "team": "NE",
+      "injury_status": null,
+      "adds_48h": 107772
+    },
+    {
+      "player_id": "11762",
+      "name": "Anthony Gould",
+      "position": "WR",
+      "team": "IND",
+      "injury_status": null,
+      "adds_48h": 105224
+    },
+    {
+      "player_id": "11562",
+      "name": "Spencer Rattler",
+      "position": "QB",
+      "team": "NO",
+      "injury_status": null,
+      "adds_48h": 104152
+    },
+    {
+      "player_id": "11625",
+      "name": "Adonai Mitchell",
+      "position": "WR",
+      "team": "NYJ",
+      "injury_status": null,
+      "adds_48h": 103840
+    },
+    {
+      "player_id": "5012",
+      "name": "Mark Andrews",
+      "position": "TE",
+      "team": "BAL",
+      "injury_status": null,
+      "adds_48h": 93969
     },
     {
       "player_id": "11563",
@@ -614,42 +638,290 @@
       "position": "QB",
       "team": "DEN",
       "injury_status": null,
-      "adds_48h": 69318
+      "adds_48h": 93912
     },
     {
-      "player_id": "11628",
-      "name": "Marvin Harrison Jr.",
-      "position": "WR",
-      "team": "HOU",
+      "player_id": "13545",
+      "name": "Trey Smack",
+      "position": "K",
+      "team": "GB",
       "injury_status": null,
-      "adds_48h": 66356
-    },
-    {
-      "player_id": "11648",
-      "name": "Kedon Slovis",
-      "position": "QB",
-      "team": "ARI",
-      "injury_status": null,
-      "adds_48h": 65412
-    },
-    {
-      "player_id": "13276",
-      "name": "Omar Cooper Jr.",
-      "position": "WR",
-      "team": "NYJ",
-      "injury_status": "Out",
-      "adds_48h": 64592
-    },
-    {
-      "player_id": "2307",
-      "name": "Marcus Mariota",
-      "position": "QB",
-      "team": "WAS",
-      "injury_status": null,
-      "adds_48h": 61468
+      "adds_48h": 70388
     }
   ],
   "transactions": [
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "created": "2026-12-09T21:22:52.342000+00:00",
+      "teams": [
+        "Wablo"
+      ],
+      "adds": [
+        {
+          "player_id": "11729",
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET",
+          "injury_status": null,
+          "to": "Wablo"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "10219",
+          "name": "Chris Rodriguez Jr.",
+          "position": "RB",
+          "team": "JAX",
+          "injury_status": null,
+          "from": "Wablo"
+        }
+      ],
+      "waiver_bid": null
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "created": "2026-12-09T16:27:18.710000+00:00",
+      "teams": [
+        "Wablo"
+      ],
+      "adds": [
+        {
+          "player_id": "CLE",
+          "name": "Cleveland Browns",
+          "position": "DEF",
+          "team": "CLE",
+          "injury_status": null,
+          "to": "Wablo"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "HOU",
+          "name": "Houston Texans",
+          "position": "DEF",
+          "team": "HOU",
+          "injury_status": null,
+          "from": "Wablo"
+        }
+      ],
+      "waiver_bid": null
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "created": "2026-12-09T16:11:30.431000+00:00",
+      "teams": [
+        "Wablo"
+      ],
+      "adds": [
+        {
+          "player_id": "12522",
+          "name": "Cam Ward",
+          "position": "QB",
+          "team": "TEN",
+          "injury_status": null,
+          "to": "Wablo"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "8132",
+          "name": "Tyler Allgeier",
+          "position": "RB",
+          "team": "ARI",
+          "injury_status": null,
+          "from": "Wablo"
+        }
+      ],
+      "waiver_bid": null
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "created": "2026-12-09T15:13:46.480000+00:00",
+      "teams": [
+        "I didn’t hear the bell"
+      ],
+      "adds": [
+        {
+          "player_id": "11603",
+          "name": "AJ Barner",
+          "position": "TE",
+          "team": "SEA",
+          "injury_status": null,
+          "to": "I didn’t hear the bell"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "5001",
+          "name": "Dalton Schultz",
+          "position": "TE",
+          "team": "HOU",
+          "injury_status": null,
+          "from": "I didn’t hear the bell"
+        }
+      ],
+      "waiver_bid": null
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "created": "2026-12-09T15:13:16.918000+00:00",
+      "teams": [
+        "I didn’t hear the bell"
+      ],
+      "adds": [
+        {
+          "player_id": "13269",
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "team": "LV",
+          "injury_status": null,
+          "to": "I didn’t hear the bell"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "12545",
+          "name": "Tyler Shough",
+          "position": "QB",
+          "team": "NO",
+          "injury_status": "Out",
+          "from": "I didn’t hear the bell"
+        }
+      ],
+      "waiver_bid": null
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "created": "2026-12-09T00:31:53.615000+00:00",
+      "teams": [
+        "andrelqtcome"
+      ],
+      "adds": [
+        {
+          "player_id": "9501",
+          "name": "DeMario Douglas",
+          "position": "WR",
+          "team": "NE",
+          "injury_status": null,
+          "to": "andrelqtcome"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "4037",
+          "name": "Chris Godwin Jr.",
+          "position": "WR",
+          "team": "TB",
+          "injury_status": "Questionable",
+          "from": "andrelqtcome"
+        }
+      ],
+      "waiver_bid": null
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "created": "2026-12-09T00:31:06.946000+00:00",
+      "teams": [
+        "andrelqtcome"
+      ],
+      "adds": [
+        {
+          "player_id": "11628",
+          "name": "Marvin Harrison Jr.",
+          "position": "WR",
+          "team": "HOU",
+          "injury_status": null,
+          "to": "andrelqtcome"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "4993",
+          "name": "Mike Gesicki",
+          "position": "TE",
+          "team": "CIN",
+          "injury_status": null,
+          "from": "andrelqtcome"
+        }
+      ],
+      "waiver_bid": null
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "created": "2026-12-09T00:30:27.809000+00:00",
+      "teams": [
+        "andrelqtcome"
+      ],
+      "adds": [
+        {
+          "player_id": "13276",
+          "name": "Omar Cooper Jr.",
+          "position": "WR",
+          "team": "NYJ",
+          "injury_status": null,
+          "to": "andrelqtcome"
+        }
+      ],
+      "drops": [],
+      "waiver_bid": null
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "created": "2026-12-09T00:26:48.878000+00:00",
+      "teams": [
+        "andrelqtcome"
+      ],
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "8126",
+          "name": "Wan'Dale Robinson",
+          "position": "WR",
+          "team": "TEN",
+          "injury_status": "IR",
+          "from": "andrelqtcome"
+        }
+      ],
+      "waiver_bid": null
+    },
+    {
+      "type": "waiver",
+      "status": "complete",
+      "created": "2026-12-08T14:49:57.715000+00:00",
+      "teams": [
+        "MOST FEARED"
+      ],
+      "adds": [
+        {
+          "player_id": "12469",
+          "name": "Dylan Sampson",
+          "position": "RB",
+          "team": "CLE",
+          "injury_status": null,
+          "to": "MOST FEARED"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "8210",
+          "name": "Chig Okonkwo",
+          "position": "TE",
+          "team": "WAS",
+          "injury_status": null,
+          "from": "MOST FEARED"
+        }
+      ],
+      "waiver_bid": null
+    },
     {
       "type": "free_agent",
       "status": "complete",
