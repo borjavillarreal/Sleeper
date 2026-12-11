@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-10T02:24:39+00:00",
+  "generated_at": "2026-12-11T05:18:01+00:00",
   "league_id": "1394777298468618240",
   "season": "2026",
   "week": 14,
@@ -444,33 +444,25 @@
       }
     ],
     "injured_reserve": [],
-    "points_this_week": 0.0
+    "points_this_week": 4.54
   },
-  "free_agents_total": 3077,
+  "free_agents_total": 3078,
   "trending_free_agents": [
-    {
-      "player_id": "12524",
-      "name": "Shedeur Sanders",
-      "position": "QB",
-      "team": "CLE",
-      "injury_status": null,
-      "adds_48h": 1103488
-    },
     {
       "player_id": "6083",
       "name": "Matt Gay",
       "position": "K",
       "team": "LV",
       "injury_status": null,
-      "adds_48h": 956020
+      "adds_48h": 748865
     },
     {
-      "player_id": "2505",
-      "name": "Darren Waller",
-      "position": "TE",
-      "team": "CAR",
-      "injury_status": "Questionable",
-      "adds_48h": 849618
+      "player_id": "12524",
+      "name": "Shedeur Sanders",
+      "position": "QB",
+      "team": "CLE",
+      "injury_status": null,
+      "adds_48h": 618304
     },
     {
       "player_id": "LV",
@@ -478,15 +470,23 @@
       "position": "DEF",
       "team": "LV",
       "injury_status": null,
-      "adds_48h": 646482
+      "adds_48h": 584382
     },
     {
-      "player_id": "8205",
-      "name": "Isiah Pacheco",
+      "player_id": "2505",
+      "name": "Darren Waller",
+      "position": "TE",
+      "team": "CAR",
+      "injury_status": "Questionable",
+      "adds_48h": 576981
+    },
+    {
+      "player_id": "11435",
+      "name": "Emanuel Wilson",
       "position": "RB",
-      "team": "DET",
-      "injury_status": "IR",
-      "adds_48h": 638184
+      "team": "SEA",
+      "injury_status": "Questionable",
+      "adds_48h": 394245
     },
     {
       "player_id": "13421",
@@ -494,7 +494,7 @@
       "position": "TE",
       "team": "NE",
       "injury_status": null,
-      "adds_48h": 364721
+      "adds_48h": 293300
     },
     {
       "player_id": "1264",
@@ -502,79 +502,7 @@
       "position": "K",
       "team": "KC",
       "injury_status": null,
-      "adds_48h": 273216
-    },
-    {
-      "player_id": "11834",
-      "name": "Devaughn Vele",
-      "position": "WR",
-      "team": "NO",
-      "injury_status": null,
-      "adds_48h": 273007
-    },
-    {
-      "player_id": "12520",
-      "name": "Xavier Restrepo",
-      "position": "WR",
-      "team": "TEN",
-      "injury_status": null,
-      "adds_48h": 260250
-    },
-    {
-      "player_id": "9482",
-      "name": "Michael Mayer",
-      "position": "TE",
-      "team": "LV",
-      "injury_status": null,
-      "adds_48h": 227178
-    },
-    {
-      "player_id": "9228",
-      "name": "Bryce Young",
-      "position": "QB",
-      "team": "CAR",
-      "injury_status": null,
-      "adds_48h": 221992
-    },
-    {
-      "player_id": "13296",
-      "name": "Caleb Douglas",
-      "position": "WR",
-      "team": "MIA",
-      "injury_status": null,
-      "adds_48h": 202584
-    },
-    {
-      "player_id": "5995",
-      "name": "Justice Hill",
-      "position": "RB",
-      "team": "BAL",
-      "injury_status": null,
-      "adds_48h": 196542
-    },
-    {
-      "player_id": "12185",
-      "name": "Spencer Shrader",
-      "position": "K",
-      "team": "IND",
-      "injury_status": null,
-      "adds_48h": 186018
-    },
-    {
-      "player_id": "8111",
-      "name": "Cade Otton",
-      "position": "TE",
-      "team": "TB",
-      "injury_status": null,
-      "adds_48h": 178620
-    },
-    {
-      "player_id": "5119",
-      "name": "Jason Sanders",
-      "position": "K",
-      "team": "NYJ",
-      "injury_status": null,
-      "adds_48h": 150860
+      "adds_48h": 273534
     },
     {
       "player_id": "3271",
@@ -582,15 +510,55 @@
       "position": "TE",
       "team": "LAR",
       "injury_status": null,
-      "adds_48h": 146799
+      "adds_48h": 187488
     },
     {
-      "player_id": "829",
-      "name": "Andy Dalton",
-      "position": "QB",
-      "team": "ATL",
+      "player_id": "12520",
+      "name": "Xavier Restrepo",
+      "position": "WR",
+      "team": "TEN",
       "injury_status": null,
-      "adds_48h": 131324
+      "adds_48h": 171554
+    },
+    {
+      "player_id": "11834",
+      "name": "Devaughn Vele",
+      "position": "WR",
+      "team": "NO",
+      "injury_status": null,
+      "adds_48h": 159432
+    },
+    {
+      "player_id": "9482",
+      "name": "Michael Mayer",
+      "position": "TE",
+      "team": "LV",
+      "injury_status": null,
+      "adds_48h": 150381
+    },
+    {
+      "player_id": "9228",
+      "name": "Bryce Young",
+      "position": "QB",
+      "team": "CAR",
+      "injury_status": null,
+      "adds_48h": 139288
+    },
+    {
+      "player_id": "12185",
+      "name": "Spencer Shrader",
+      "position": "K",
+      "team": "IND",
+      "injury_status": null,
+      "adds_48h": 138308
+    },
+    {
+      "player_id": "5995",
+      "name": "Justice Hill",
+      "position": "RB",
+      "team": "BAL",
+      "injury_status": null,
+      "adds_48h": 127188
     },
     {
       "player_id": "4177",
@@ -598,7 +566,39 @@
       "position": "WR",
       "team": "NE",
       "injury_status": null,
-      "adds_48h": 107772
+      "adds_48h": 124002
+    },
+    {
+      "player_id": "9511",
+      "name": "Keaton Mitchell",
+      "position": "RB",
+      "team": "LAC",
+      "injury_status": null,
+      "adds_48h": 118719
+    },
+    {
+      "player_id": "8111",
+      "name": "Cade Otton",
+      "position": "TE",
+      "team": "TB",
+      "injury_status": null,
+      "adds_48h": 117942
+    },
+    {
+      "player_id": "5119",
+      "name": "Jason Sanders",
+      "position": "K",
+      "team": "NYJ",
+      "injury_status": null,
+      "adds_48h": 117670
+    },
+    {
+      "player_id": "13296",
+      "name": "Caleb Douglas",
+      "position": "WR",
+      "team": "MIA",
+      "injury_status": null,
+      "adds_48h": 116664
     },
     {
       "player_id": "11762",
@@ -606,15 +606,15 @@
       "position": "WR",
       "team": "IND",
       "injury_status": null,
-      "adds_48h": 105224
+      "adds_48h": 106400
     },
     {
-      "player_id": "11562",
-      "name": "Spencer Rattler",
+      "player_id": "829",
+      "name": "Andy Dalton",
       "position": "QB",
-      "team": "NO",
+      "team": "ATL",
       "injury_status": null,
-      "adds_48h": 104152
+      "adds_48h": 94996
     },
     {
       "player_id": "11625",
@@ -622,34 +622,83 @@
       "position": "WR",
       "team": "NYJ",
       "injury_status": null,
-      "adds_48h": 103840
+      "adds_48h": 92112
     },
     {
-      "player_id": "5012",
-      "name": "Mark Andrews",
-      "position": "TE",
-      "team": "BAL",
-      "injury_status": null,
-      "adds_48h": 93969
-    },
-    {
-      "player_id": "11563",
-      "name": "Bo Nix",
+      "player_id": "11562",
+      "name": "Spencer Rattler",
       "position": "QB",
-      "team": "DEN",
+      "team": "NO",
       "injury_status": null,
-      "adds_48h": 93912
+      "adds_48h": 92008
     },
     {
-      "player_id": "13545",
-      "name": "Trey Smack",
+      "player_id": "2747",
+      "name": "Jason Myers",
       "position": "K",
-      "team": "GB",
+      "team": "SEA",
       "injury_status": null,
-      "adds_48h": 70388
+      "adds_48h": 74745
+    },
+    {
+      "player_id": "8135",
+      "name": "Treylon Burks",
+      "position": "WR",
+      "team": "WAS",
+      "injury_status": null,
+      "adds_48h": 69153
     }
   ],
   "transactions": [
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "created": "2026-12-10T17:27:14.367000+00:00",
+      "teams": [
+        "Osama Bin Madden"
+      ],
+      "adds": [],
+      "drops": [
+        {
+          "player_id": "11610",
+          "name": "Malik Washington",
+          "position": "WR",
+          "team": "MIA",
+          "injury_status": "IR",
+          "from": "Osama Bin Madden"
+        }
+      ],
+      "waiver_bid": null
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "created": "2026-12-10T17:22:09.836000+00:00",
+      "teams": [
+        "Osama Bin Madden"
+      ],
+      "adds": [
+        {
+          "player_id": "8205",
+          "name": "Isiah Pacheco",
+          "position": "RB",
+          "team": "DET",
+          "injury_status": "IR",
+          "to": "Osama Bin Madden"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "11435",
+          "name": "Emanuel Wilson",
+          "position": "RB",
+          "team": "SEA",
+          "injury_status": "Questionable",
+          "from": "Osama Bin Madden"
+        }
+      ],
+      "waiver_bid": null
+    },
     {
       "type": "free_agent",
       "status": "complete",
