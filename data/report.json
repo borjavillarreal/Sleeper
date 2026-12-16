@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T09:29:37+00:00",
+  "generated_at": "2026-12-16T05:34:04+00:00",
   "league_id": "1394777298468618240",
   "season": "2026",
   "week": 15,
@@ -454,15 +454,23 @@
       "position": "RB",
       "team": "CLE",
       "injury_status": null,
-      "adds_48h": 1601304
+      "adds_48h": 1667256
     },
     {
-      "player_id": "6918",
-      "name": "Salvon Ahmed",
+      "player_id": "12787",
+      "name": "Josh Williams",
       "position": "RB",
-      "team": "CHI",
+      "team": "TB",
       "injury_status": null,
-      "adds_48h": 262969
+      "adds_48h": 1141830
+    },
+    {
+      "player_id": "8111",
+      "name": "Cade Otton",
+      "position": "TE",
+      "team": "TB",
+      "injury_status": null,
+      "adds_48h": 846990
     },
     {
       "player_id": "13317",
@@ -470,23 +478,7 @@
       "position": "WR",
       "team": "TB",
       "injury_status": null,
-      "adds_48h": 243366
-    },
-    {
-      "player_id": "9754",
-      "name": "Quentin Johnston",
-      "position": "WR",
-      "team": "LAC",
-      "injury_status": null,
-      "adds_48h": 177660
-    },
-    {
-      "player_id": "3271",
-      "name": "Tyler Higbee",
-      "position": "TE",
-      "team": "LAR",
-      "injury_status": null,
-      "adds_48h": 171702
+      "adds_48h": 818202
     },
     {
       "player_id": "7694",
@@ -494,15 +486,15 @@
       "position": "TE",
       "team": "CAR",
       "injury_status": null,
-      "adds_48h": 168844
+      "adds_48h": 493068
     },
     {
-      "player_id": "12524",
-      "name": "Shedeur Sanders",
-      "position": "QB",
-      "team": "CLE",
+      "player_id": "9754",
+      "name": "Quentin Johnston",
+      "position": "WR",
+      "team": "LAC",
       "injury_status": null,
-      "adds_48h": 156504
+      "adds_48h": 466214
     },
     {
       "player_id": "5119",
@@ -510,95 +502,7 @@
       "position": "K",
       "team": "NYJ",
       "injury_status": null,
-      "adds_48h": 140165
-    },
-    {
-      "player_id": "LV",
-      "name": "Las Vegas Raiders",
-      "position": "DEF",
-      "team": "LV",
-      "injury_status": null,
-      "adds_48h": 136038
-    },
-    {
-      "player_id": "11435",
-      "name": "Emanuel Wilson",
-      "position": "RB",
-      "team": "SEA",
-      "injury_status": null,
-      "adds_48h": 107289
-    },
-    {
-      "player_id": "11562",
-      "name": "Spencer Rattler",
-      "position": "QB",
-      "team": "NO",
-      "injury_status": null,
-      "adds_48h": 82080
-    },
-    {
-      "player_id": "5995",
-      "name": "Justice Hill",
-      "position": "RB",
-      "team": "BAL",
-      "injury_status": null,
-      "adds_48h": 81558
-    },
-    {
-      "player_id": "1264",
-      "name": "Justin Tucker",
-      "position": "K",
-      "team": "KC",
-      "injury_status": null,
-      "adds_48h": 81474
-    },
-    {
-      "player_id": "9482",
-      "name": "Michael Mayer",
-      "position": "TE",
-      "team": "LV",
-      "injury_status": null,
-      "adds_48h": 80100
-    },
-    {
-      "player_id": "12502",
-      "name": "Gunnar Helm",
-      "position": "TE",
-      "team": "TEN",
-      "injury_status": null,
-      "adds_48h": 66115
-    },
-    {
-      "player_id": "10219",
-      "name": "Chris Rodriguez Jr.",
-      "position": "RB",
-      "team": "JAX",
-      "injury_status": "Out",
-      "adds_48h": 65142
-    },
-    {
-      "player_id": "9511",
-      "name": "Keaton Mitchell",
-      "position": "RB",
-      "team": "LAC",
-      "injury_status": null,
-      "adds_48h": 62514
-    },
-    {
-      "player_id": "2359",
-      "name": "Ameer Abdullah",
-      "position": "RB",
-      "team": "JAX",
-      "injury_status": null,
-      "adds_48h": 51039
-    },
-    {
-      "player_id": "13414",
-      "name": "Kaelon Black",
-      "position": "RB",
-      "team": "SF",
-      "injury_status": null,
-      "adds_48h": 50491
+      "adds_48h": 447660
     },
     {
       "player_id": "WAS",
@@ -606,31 +510,87 @@
       "position": "DEF",
       "team": "WAS",
       "injury_status": null,
-      "adds_48h": 49217
+      "adds_48h": 370643
     },
     {
-      "player_id": "8135",
-      "name": "Treylon Burks",
-      "position": "WR",
-      "team": "WAS",
+      "player_id": "3271",
+      "name": "Tyler Higbee",
+      "position": "TE",
+      "team": "LAR",
       "injury_status": null,
-      "adds_48h": 49140
+      "adds_48h": 229284
     },
     {
-      "player_id": "2747",
-      "name": "Jason Myers",
-      "position": "K",
+      "player_id": "4144",
+      "name": "Jonnu Smith",
+      "position": "TE",
+      "team": "GB",
+      "injury_status": null,
+      "adds_48h": 177415
+    },
+    {
+      "player_id": "12524",
+      "name": "Shedeur Sanders",
+      "position": "QB",
+      "team": "CLE",
+      "injury_status": null,
+      "adds_48h": 159768
+    },
+    {
+      "player_id": "5995",
+      "name": "Justice Hill",
+      "position": "RB",
+      "team": "BAL",
+      "injury_status": null,
+      "adds_48h": 152055
+    },
+    {
+      "player_id": "11562",
+      "name": "Spencer Rattler",
+      "position": "QB",
+      "team": "NO",
+      "injury_status": null,
+      "adds_48h": 122344
+    },
+    {
+      "player_id": "13414",
+      "name": "Kaelon Black",
+      "position": "RB",
+      "team": "SF",
+      "injury_status": null,
+      "adds_48h": 110082
+    },
+    {
+      "player_id": "NYJ",
+      "name": "New York Jets",
+      "position": "DEF",
+      "team": "NYJ",
+      "injury_status": null,
+      "adds_48h": 93594
+    },
+    {
+      "player_id": "11435",
+      "name": "Emanuel Wilson",
+      "position": "RB",
       "team": "SEA",
       "injury_status": null,
-      "adds_48h": 45745
+      "adds_48h": 92637
     },
     {
-      "player_id": "4993",
-      "name": "Mike Gesicki",
+      "player_id": "12502",
+      "name": "Gunnar Helm",
       "position": "TE",
-      "team": "CIN",
+      "team": "TEN",
       "injury_status": null,
-      "adds_48h": 41784
+      "adds_48h": 80311
+    },
+    {
+      "player_id": "1373",
+      "name": "Geno Smith",
+      "position": "QB",
+      "team": "NYJ",
+      "injury_status": null,
+      "adds_48h": 76176
     },
     {
       "player_id": "11762",
@@ -638,7 +598,23 @@
       "position": "WR",
       "team": "IND",
       "injury_status": null,
-      "adds_48h": 41181
+      "adds_48h": 66612
+    },
+    {
+      "player_id": "HOU",
+      "name": "Houston Texans",
+      "position": "DEF",
+      "team": "HOU",
+      "injury_status": null,
+      "adds_48h": 63690
+    },
+    {
+      "player_id": "6865",
+      "name": "Colby Parkinson",
+      "position": "TE",
+      "team": "LAR",
+      "injury_status": null,
+      "adds_48h": 59892
     },
     {
       "player_id": "9228",
@@ -646,8 +622,91 @@
       "position": "QB",
       "team": "CAR",
       "injury_status": null,
-      "adds_48h": 38192
+      "adds_48h": 57484
+    },
+    {
+      "player_id": "13296",
+      "name": "Caleb Douglas",
+      "position": "WR",
+      "team": "MIA",
+      "injury_status": "Questionable",
+      "adds_48h": 54224
+    },
+    {
+      "player_id": "12500",
+      "name": "Quinn Ewers",
+      "position": "QB",
+      "team": "JAX",
+      "injury_status": null,
+      "adds_48h": 50751
+    },
+    {
+      "player_id": "PIT",
+      "name": "Pittsburgh Steelers",
+      "position": "DEF",
+      "team": "PIT",
+      "injury_status": null,
+      "adds_48h": 46368
     }
   ],
-  "transactions": []
+  "transactions": [
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "created": "2026-12-16T02:37:45.547000+00:00",
+      "teams": [
+        "Wablo"
+      ],
+      "adds": [
+        {
+          "player_id": "9506",
+          "name": "Sean Tucker",
+          "position": "RB",
+          "team": "TB",
+          "injury_status": null,
+          "to": "Wablo"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "8111",
+          "name": "Cade Otton",
+          "position": "TE",
+          "team": "TB",
+          "injury_status": null,
+          "from": "Wablo"
+        }
+      ],
+      "waiver_bid": null
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "created": "2026-12-15T10:42:42.055000+00:00",
+      "teams": [
+        "Wablo"
+      ],
+      "adds": [
+        {
+          "player_id": "GB",
+          "name": "Green Bay Packers",
+          "position": "DEF",
+          "team": "GB",
+          "injury_status": null,
+          "to": "Wablo"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "11729",
+          "name": "Sione Vaki",
+          "position": "RB",
+          "team": "DET",
+          "injury_status": "Out",
+          "from": "Wablo"
+        }
+      ],
+      "waiver_bid": null
+    }
+  ]
 }
