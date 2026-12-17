@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-16T20:46:47+00:00",
+  "generated_at": "2026-12-17T17:39:31+00:00",
   "league_id": "1394777298468618240",
   "season": "2026",
   "week": 15,
@@ -114,7 +114,7 @@
         "name": "Bhayshul Tuten",
         "position": "RB",
         "team": "JAX",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "points_last_week": 13.9
       },
       {
@@ -154,7 +154,7 @@
         "name": "Konata Mumpfield",
         "position": "WR",
         "team": "LAR",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "points_last_week": 9.7
       },
       {
@@ -454,7 +454,7 @@
       "position": "RB",
       "team": "TB",
       "injury_status": null,
-      "adds_48h": 2891493
+      "adds_48h": 3609774
     },
     {
       "player_id": "12472",
@@ -462,7 +462,7 @@
       "position": "RB",
       "team": "CLE",
       "injury_status": null,
-      "adds_48h": 1861768
+      "adds_48h": 1309032
     },
     {
       "player_id": "13317",
@@ -470,7 +470,7 @@
       "position": "WR",
       "team": "TB",
       "injury_status": null,
-      "adds_48h": 1107360
+      "adds_48h": 952410
     },
     {
       "player_id": "8111",
@@ -478,7 +478,7 @@
       "position": "TE",
       "team": "TB",
       "injury_status": null,
-      "adds_48h": 1081350
+      "adds_48h": 926616
     },
     {
       "player_id": "WAS",
@@ -486,7 +486,7 @@
       "position": "DEF",
       "team": "WAS",
       "injury_status": null,
-      "adds_48h": 699279
+      "adds_48h": 705544
     },
     {
       "player_id": "9754",
@@ -494,7 +494,7 @@
       "position": "WR",
       "team": "LAC",
       "injury_status": null,
-      "adds_48h": 658462
+      "adds_48h": 584864
     },
     {
       "player_id": "7694",
@@ -502,7 +502,7 @@
       "position": "TE",
       "team": "CAR",
       "injury_status": null,
-      "adds_48h": 633700
+      "adds_48h": 512484
     },
     {
       "player_id": "3271",
@@ -510,7 +510,7 @@
       "position": "TE",
       "team": "LAR",
       "injury_status": null,
-      "adds_48h": 334026
+      "adds_48h": 269658
     },
     {
       "player_id": "4144",
@@ -518,15 +518,7 @@
       "position": "TE",
       "team": "GB",
       "injury_status": null,
-      "adds_48h": 252224
-    },
-    {
-      "player_id": "5995",
-      "name": "Justice Hill",
-      "position": "RB",
-      "team": "BAL",
-      "injury_status": null,
-      "adds_48h": 217197
+      "adds_48h": 244405
     },
     {
       "player_id": "12524",
@@ -534,7 +526,15 @@
       "position": "QB",
       "team": "CLE",
       "injury_status": null,
-      "adds_48h": 214744
+      "adds_48h": 189472
+    },
+    {
+      "player_id": "5995",
+      "name": "Justice Hill",
+      "position": "RB",
+      "team": "BAL",
+      "injury_status": null,
+      "adds_48h": 183645
     },
     {
       "player_id": "NYJ",
@@ -542,15 +542,7 @@
       "position": "DEF",
       "team": "NYJ",
       "injury_status": null,
-      "adds_48h": 161390
-    },
-    {
-      "player_id": "11562",
-      "name": "Spencer Rattler",
-      "position": "QB",
-      "team": "NO",
-      "injury_status": null,
-      "adds_48h": 155584
+      "adds_48h": 155426
     },
     {
       "player_id": "13414",
@@ -558,7 +550,7 @@
       "position": "RB",
       "team": "SF",
       "injury_status": null,
-      "adds_48h": 152614
+      "adds_48h": 134638
     },
     {
       "player_id": "11435",
@@ -566,7 +558,15 @@
       "position": "RB",
       "team": "SEA",
       "injury_status": null,
-      "adds_48h": 132723
+      "adds_48h": 129807
+    },
+    {
+      "player_id": "11562",
+      "name": "Spencer Rattler",
+      "position": "QB",
+      "team": "NO",
+      "injury_status": null,
+      "adds_48h": 121592
     },
     {
       "player_id": "1373",
@@ -574,31 +574,7 @@
       "position": "QB",
       "team": "NYJ",
       "injury_status": null,
-      "adds_48h": 123284
-    },
-    {
-      "player_id": "HOU",
-      "name": "Houston Texans",
-      "position": "DEF",
-      "team": "HOU",
-      "injury_status": null,
-      "adds_48h": 101955
-    },
-    {
-      "player_id": "11762",
-      "name": "Anthony Gould",
-      "position": "WR",
-      "team": "IND",
-      "injury_status": null,
-      "adds_48h": 89936
-    },
-    {
-      "player_id": "12502",
-      "name": "Gunnar Helm",
-      "position": "TE",
-      "team": "TEN",
-      "injury_status": null,
-      "adds_48h": 89264
+      "adds_48h": 113952
     },
     {
       "player_id": "12500",
@@ -606,15 +582,15 @@
       "position": "QB",
       "team": "JAX",
       "injury_status": null,
-      "adds_48h": 88956
+      "adds_48h": 97983
     },
     {
-      "player_id": "4147",
-      "name": "Samaje Perine",
-      "position": "RB",
-      "team": "CIN",
+      "player_id": "HOU",
+      "name": "Houston Texans",
+      "position": "DEF",
+      "team": "HOU",
       "injury_status": null,
-      "adds_48h": 87444
+      "adds_48h": 97080
     },
     {
       "player_id": "9228",
@@ -622,23 +598,31 @@
       "position": "QB",
       "team": "CAR",
       "injury_status": null,
-      "adds_48h": 86656
+      "adds_48h": 83844
     },
     {
-      "player_id": "13296",
-      "name": "Caleb Douglas",
+      "player_id": "11762",
+      "name": "Anthony Gould",
       "position": "WR",
-      "team": "MIA",
-      "injury_status": "Questionable",
-      "adds_48h": 79920
+      "team": "IND",
+      "injury_status": null,
+      "adds_48h": 83762
     },
     {
-      "player_id": "6865",
-      "name": "Colby Parkinson",
-      "position": "TE",
-      "team": "LAR",
+      "player_id": "4147",
+      "name": "Samaje Perine",
+      "position": "RB",
+      "team": "CIN",
       "injury_status": null,
-      "adds_48h": 79770
+      "adds_48h": 81420
+    },
+    {
+      "player_id": "NO",
+      "name": "New Orleans Saints",
+      "position": "DEF",
+      "team": "NO",
+      "injury_status": null,
+      "adds_48h": 73880
     },
     {
       "player_id": "NYG",
@@ -646,7 +630,23 @@
       "position": "DEF",
       "team": "NYG",
       "injury_status": null,
-      "adds_48h": 73456
+      "adds_48h": 70276
+    },
+    {
+      "player_id": "13296",
+      "name": "Caleb Douglas",
+      "position": "WR",
+      "team": "MIA",
+      "injury_status": "Questionable",
+      "adds_48h": 68976
+    },
+    {
+      "player_id": "PIT",
+      "name": "Pittsburgh Steelers",
+      "position": "DEF",
+      "team": "PIT",
+      "injury_status": null,
+      "adds_48h": 64692
     }
   ],
   "transactions": [
