@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T17:39:31+00:00",
+  "generated_at": "2026-12-18T17:23:12+00:00",
   "league_id": "1394777298468618240",
   "season": "2026",
   "week": 15,
@@ -28,12 +28,12 @@
         "points_last_week": 10.9
       },
       {
-        "player_id": "12474",
-        "name": "Woody Marks",
+        "player_id": "12490",
+        "name": "Bhayshul Tuten",
         "position": "RB",
-        "team": "HOU",
-        "injury_status": null,
-        "points_last_week": 8.5
+        "team": "JAX",
+        "injury_status": "Questionable",
+        "points_last_week": 13.9
       },
       {
         "player_id": "10229",
@@ -154,7 +154,7 @@
         "name": "Konata Mumpfield",
         "position": "WR",
         "team": "LAR",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "points_last_week": 9.7
       },
       {
@@ -231,7 +231,7 @@
         "injury_status": "IR"
       }
     ],
-    "points_this_week": 0.0
+    "points_this_week": 28.58
   },
   "opponent": {
     "roster_id": 6,
@@ -241,12 +241,12 @@
     "points_last_week": 138.34,
     "starters": [
       {
-        "player_id": "13269",
-        "name": "Fernando Mendoza",
+        "player_id": "9228",
+        "name": "Bryce Young",
         "position": "QB",
-        "team": "LV",
+        "team": "CAR",
         "injury_status": null,
-        "points_last_week": 10.34
+        "points_last_week": null
       },
       {
         "player_id": "6813",
@@ -265,12 +265,12 @@
         "points_last_week": 21.0
       },
       {
-        "player_id": "5947",
-        "name": "Jakobi Meyers",
+        "player_id": "9487",
+        "name": "Parker Washington",
         "position": "WR",
         "team": "JAX",
         "injury_status": null,
-        "points_last_week": 23.8
+        "points_last_week": 0.0
       },
       {
         "player_id": "7525",
@@ -379,14 +379,6 @@
         "points_last_week": 15.0
       },
       {
-        "player_id": "13269",
-        "name": "Fernando Mendoza",
-        "position": "QB",
-        "team": "LV",
-        "injury_status": null,
-        "points_last_week": 10.34
-      },
-      {
         "player_id": "8228",
         "name": "Jaylen Warren",
         "position": "RB",
@@ -439,8 +431,16 @@
         "name": "Parker Washington",
         "position": "WR",
         "team": "JAX",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "points_last_week": 0.0
+      },
+      {
+        "player_id": "9228",
+        "name": "Bryce Young",
+        "position": "QB",
+        "team": "CAR",
+        "injury_status": null,
+        "points_last_week": null
       }
     ],
     "injured_reserve": [],
@@ -454,47 +454,7 @@
       "position": "RB",
       "team": "TB",
       "injury_status": null,
-      "adds_48h": 3609774
-    },
-    {
-      "player_id": "12472",
-      "name": "Raheim Sanders",
-      "position": "RB",
-      "team": "CLE",
-      "injury_status": null,
-      "adds_48h": 1309032
-    },
-    {
-      "player_id": "13317",
-      "name": "Ted Hurst III",
-      "position": "WR",
-      "team": "TB",
-      "injury_status": null,
-      "adds_48h": 952410
-    },
-    {
-      "player_id": "8111",
-      "name": "Cade Otton",
-      "position": "TE",
-      "team": "TB",
-      "injury_status": null,
-      "adds_48h": 926616
-    },
-    {
-      "player_id": "WAS",
-      "name": "Washington Commanders",
-      "position": "DEF",
-      "team": "WAS",
-      "injury_status": null,
-      "adds_48h": 705544
-    },
-    {
-      "player_id": "9754",
-      "name": "Quentin Johnston",
-      "position": "WR",
-      "team": "LAC",
-      "injury_status": null,
-      "adds_48h": 584864
+      "adds_48h": 1863531
     },
     {
       "player_id": "7694",
@@ -502,55 +462,31 @@
       "position": "TE",
       "team": "CAR",
       "injury_status": null,
-      "adds_48h": 512484
+      "adds_48h": 531628
     },
     {
-      "player_id": "3271",
-      "name": "Tyler Higbee",
+      "player_id": "8111",
+      "name": "Cade Otton",
       "position": "TE",
-      "team": "LAR",
+      "team": "TB",
       "injury_status": null,
-      "adds_48h": 269658
+      "adds_48h": 464532
     },
     {
-      "player_id": "4144",
-      "name": "Jonnu Smith",
-      "position": "TE",
-      "team": "GB",
-      "injury_status": null,
-      "adds_48h": 244405
-    },
-    {
-      "player_id": "12524",
-      "name": "Shedeur Sanders",
-      "position": "QB",
-      "team": "CLE",
-      "injury_status": null,
-      "adds_48h": 189472
-    },
-    {
-      "player_id": "5995",
-      "name": "Justice Hill",
-      "position": "RB",
-      "team": "BAL",
-      "injury_status": null,
-      "adds_48h": 183645
-    },
-    {
-      "player_id": "NYJ",
-      "name": "New York Jets",
+      "player_id": "WAS",
+      "name": "Washington Commanders",
       "position": "DEF",
-      "team": "NYJ",
+      "team": "WAS",
       "injury_status": null,
-      "adds_48h": 155426
+      "adds_48h": 428932
     },
     {
-      "player_id": "13414",
-      "name": "Kaelon Black",
-      "position": "RB",
-      "team": "SF",
+      "player_id": "9754",
+      "name": "Quentin Johnston",
+      "position": "WR",
+      "team": "LAC",
       "injury_status": null,
-      "adds_48h": 134638
+      "adds_48h": 190022
     },
     {
       "player_id": "11435",
@@ -558,23 +494,23 @@
       "position": "RB",
       "team": "SEA",
       "injury_status": null,
-      "adds_48h": 129807
+      "adds_48h": 158877
     },
     {
-      "player_id": "11562",
-      "name": "Spencer Rattler",
+      "player_id": "12524",
+      "name": "Shedeur Sanders",
       "position": "QB",
-      "team": "NO",
+      "team": "CLE",
       "injury_status": null,
-      "adds_48h": 121592
+      "adds_48h": 144344
     },
     {
-      "player_id": "1373",
-      "name": "Geno Smith",
-      "position": "QB",
-      "team": "NYJ",
+      "player_id": "3271",
+      "name": "Tyler Higbee",
+      "position": "TE",
+      "team": "LAR",
       "injury_status": null,
-      "adds_48h": 113952
+      "adds_48h": 140949
     },
     {
       "player_id": "12500",
@@ -582,47 +518,63 @@
       "position": "QB",
       "team": "JAX",
       "injury_status": null,
-      "adds_48h": 97983
+      "adds_48h": 127062
     },
     {
-      "player_id": "HOU",
-      "name": "Houston Texans",
-      "position": "DEF",
-      "team": "HOU",
-      "injury_status": null,
-      "adds_48h": 97080
-    },
-    {
-      "player_id": "9228",
-      "name": "Bryce Young",
+      "player_id": "1373",
+      "name": "Geno Smith",
       "position": "QB",
-      "team": "CAR",
+      "team": "NYJ",
       "injury_status": null,
-      "adds_48h": 83844
+      "adds_48h": 99608
     },
     {
-      "player_id": "11762",
-      "name": "Anthony Gould",
-      "position": "WR",
-      "team": "IND",
+      "player_id": "4144",
+      "name": "Jonnu Smith",
+      "position": "TE",
+      "team": "GB",
       "injury_status": null,
-      "adds_48h": 83762
+      "adds_48h": 95277
     },
     {
-      "player_id": "4147",
-      "name": "Samaje Perine",
-      "position": "RB",
-      "team": "CIN",
-      "injury_status": null,
-      "adds_48h": 81420
-    },
-    {
-      "player_id": "NO",
-      "name": "New Orleans Saints",
+      "player_id": "NYJ",
+      "name": "New York Jets",
       "position": "DEF",
+      "team": "NYJ",
+      "injury_status": null,
+      "adds_48h": 84544
+    },
+    {
+      "player_id": "5995",
+      "name": "Justice Hill",
+      "position": "RB",
+      "team": "BAL",
+      "injury_status": null,
+      "adds_48h": 81909
+    },
+    {
+      "player_id": "13414",
+      "name": "Kaelon Black",
+      "position": "RB",
+      "team": "SF",
+      "injury_status": null,
+      "adds_48h": 72814
+    },
+    {
+      "player_id": "11562",
+      "name": "Spencer Rattler",
+      "position": "QB",
       "team": "NO",
       "injury_status": null,
-      "adds_48h": 73880
+      "adds_48h": 61232
+    },
+    {
+      "player_id": "11648",
+      "name": "Kedon Slovis",
+      "position": "QB",
+      "team": "ARI",
+      "injury_status": null,
+      "adds_48h": 57956
     },
     {
       "player_id": "NYG",
@@ -630,15 +582,63 @@
       "position": "DEF",
       "team": "NYG",
       "injury_status": null,
-      "adds_48h": 70276
+      "adds_48h": 55228
+    },
+    {
+      "player_id": "HOU",
+      "name": "Houston Texans",
+      "position": "DEF",
+      "team": "HOU",
+      "injury_status": null,
+      "adds_48h": 54680
+    },
+    {
+      "player_id": "13545",
+      "name": "Trey Smack",
+      "position": "K",
+      "team": "GB",
+      "injury_status": null,
+      "adds_48h": 48208
+    },
+    {
+      "player_id": "1433",
+      "name": "Brandon McManus",
+      "position": "K",
+      "team": "LAR",
+      "injury_status": null,
+      "adds_48h": 46160
+    },
+    {
+      "player_id": "11762",
+      "name": "Anthony Gould",
+      "position": "WR",
+      "team": "IND",
+      "injury_status": null,
+      "adds_48h": 45297
     },
     {
       "player_id": "13296",
       "name": "Caleb Douglas",
       "position": "WR",
       "team": "MIA",
-      "injury_status": "Questionable",
-      "adds_48h": 68976
+      "injury_status": null,
+      "adds_48h": 41944
+    },
+    {
+      "player_id": "12185",
+      "name": "Spencer Shrader",
+      "position": "K",
+      "team": "IND",
+      "injury_status": null,
+      "adds_48h": 38088
+    },
+    {
+      "player_id": "6865",
+      "name": "Colby Parkinson",
+      "position": "TE",
+      "team": "LAR",
+      "injury_status": null,
+      "adds_48h": 37110
     },
     {
       "player_id": "PIT",
@@ -646,10 +646,97 @@
       "position": "DEF",
       "team": "PIT",
       "injury_status": null,
-      "adds_48h": 64692
+      "adds_48h": 36216
     }
   ],
   "transactions": [
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "created": "2026-12-17T21:53:50.128000+00:00",
+      "teams": [
+        "I didn’t hear the bell"
+      ],
+      "adds": [
+        {
+          "player_id": "9228",
+          "name": "Bryce Young",
+          "position": "QB",
+          "team": "CAR",
+          "injury_status": null,
+          "to": "I didn’t hear the bell"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "13269",
+          "name": "Fernando Mendoza",
+          "position": "QB",
+          "team": "LV",
+          "injury_status": null,
+          "from": "I didn’t hear the bell"
+        }
+      ],
+      "waiver_bid": null
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "created": "2026-12-17T18:53:08.366000+00:00",
+      "teams": [
+        "andrelqtcome"
+      ],
+      "adds": [
+        {
+          "player_id": "13317",
+          "name": "Ted Hurst III",
+          "position": "WR",
+          "team": "TB",
+          "injury_status": null,
+          "to": "andrelqtcome"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "11628",
+          "name": "Marvin Harrison Jr.",
+          "position": "WR",
+          "team": "HOU",
+          "injury_status": null,
+          "from": "andrelqtcome"
+        }
+      ],
+      "waiver_bid": null
+    },
+    {
+      "type": "free_agent",
+      "status": "complete",
+      "created": "2026-12-17T18:50:04.168000+00:00",
+      "teams": [
+        "andrelqtcome"
+      ],
+      "adds": [
+        {
+          "player_id": "12472",
+          "name": "Raheim Sanders",
+          "position": "RB",
+          "team": "CLE",
+          "injury_status": null,
+          "to": "andrelqtcome"
+        }
+      ],
+      "drops": [
+        {
+          "player_id": "9502",
+          "name": "Tank Dell",
+          "position": "WR",
+          "team": "HOU",
+          "injury_status": "Questionable",
+          "from": "andrelqtcome"
+        }
+      ],
+      "waiver_bid": null
+    },
     {
       "type": "free_agent",
       "status": "complete",
