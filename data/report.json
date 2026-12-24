@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T18:39:34+00:00",
+  "generated_at": "2026-12-24T18:18:22+00:00",
   "league_id": "1394777298468618240",
   "season": "2026",
   "week": 16,
@@ -32,7 +32,7 @@
         "name": "Bhayshul Tuten",
         "position": "RB",
         "team": "JAX",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "points_last_week": 13.9
       },
       {
@@ -138,7 +138,7 @@
         "name": "Bhayshul Tuten",
         "position": "RB",
         "team": "JAX",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "points_last_week": 13.9
       },
       {
@@ -245,7 +245,7 @@
         "name": "Rhamondre Stevenson",
         "position": "RB",
         "team": "NE",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "points_last_week": 16.4
       },
       {
@@ -277,7 +277,7 @@
         "name": "Kyle Pitts Sr.",
         "position": "TE",
         "team": "ATL",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "points_last_week": 17.7
       },
       {
@@ -335,7 +335,7 @@
         "name": "Kyle Pitts Sr.",
         "position": "TE",
         "team": "ATL",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "points_last_week": 17.7
       },
       {
@@ -343,7 +343,7 @@
         "name": "Rhamondre Stevenson",
         "position": "RB",
         "team": "NE",
-        "injury_status": null,
+        "injury_status": "Questionable",
         "points_last_week": 16.4
       },
       {
@@ -457,12 +457,20 @@
   "free_agents_total": 3077,
   "trending_free_agents": [
     {
+      "player_id": "9225",
+      "name": "Tank Bigsby",
+      "position": "RB",
+      "team": "PHI",
+      "injury_status": null,
+      "adds_48h": 1257368
+    },
+    {
       "player_id": "NO",
       "name": "New Orleans Saints",
       "position": "DEF",
       "team": "NO",
       "injury_status": null,
-      "adds_48h": 1238080
+      "adds_48h": 1247470
     },
     {
       "player_id": "8154",
@@ -470,7 +478,7 @@
       "position": "RB",
       "team": "ATL",
       "injury_status": null,
-      "adds_48h": 952638
+      "adds_48h": 868620
     },
     {
       "player_id": "13269",
@@ -478,7 +486,7 @@
       "position": "QB",
       "team": "LV",
       "injury_status": null,
-      "adds_48h": 669648
+      "adds_48h": 687992
     },
     {
       "player_id": "12502",
@@ -486,39 +494,7 @@
       "position": "TE",
       "team": "TEN",
       "injury_status": null,
-      "adds_48h": 640885
-    },
-    {
-      "player_id": "12511",
-      "name": "Will Howard",
-      "position": "QB",
-      "team": "PIT",
-      "injury_status": null,
-      "adds_48h": 350165
-    },
-    {
-      "player_id": "9225",
-      "name": "Tank Bigsby",
-      "position": "RB",
-      "team": "PHI",
-      "injury_status": null,
-      "adds_48h": 321034
-    },
-    {
-      "player_id": "4147",
-      "name": "Samaje Perine",
-      "position": "RB",
-      "team": "CIN",
-      "injury_status": "Questionable",
-      "adds_48h": 316448
-    },
-    {
-      "player_id": "9230",
-      "name": "Tanner McKee",
-      "position": "QB",
-      "team": "PHI",
-      "injury_status": null,
-      "adds_48h": 245544
+      "adds_48h": 661899
     },
     {
       "player_id": "11562",
@@ -526,15 +502,15 @@
       "position": "QB",
       "team": "NO",
       "injury_status": null,
-      "adds_48h": 222104
+      "adds_48h": 274440
     },
     {
-      "player_id": "9754",
-      "name": "Quentin Johnston",
-      "position": "WR",
-      "team": "LAC",
-      "injury_status": null,
-      "adds_48h": 184884
+      "player_id": "4147",
+      "name": "Samaje Perine",
+      "position": "RB",
+      "team": "CIN",
+      "injury_status": "Questionable",
+      "adds_48h": 262504
     },
     {
       "player_id": "5995",
@@ -542,23 +518,23 @@
       "position": "RB",
       "team": "BAL",
       "injury_status": null,
-      "adds_48h": 156474
+      "adds_48h": 242370
     },
     {
-      "player_id": "12520",
-      "name": "Xavier Restrepo",
-      "position": "WR",
-      "team": "TEN",
+      "player_id": "12511",
+      "name": "Will Howard",
+      "position": "QB",
+      "team": "PIT",
       "injury_status": null,
-      "adds_48h": 156140
+      "adds_48h": 236520
     },
     {
-      "player_id": "12535",
-      "name": "Isaac TeSlaa",
-      "position": "WR",
-      "team": "DET",
+      "player_id": "9230",
+      "name": "Tanner McKee",
+      "position": "QB",
+      "team": "PHI",
       "injury_status": null,
-      "adds_48h": 122312
+      "adds_48h": 230040
     },
     {
       "player_id": "11653",
@@ -566,7 +542,31 @@
       "position": "K",
       "team": "NO",
       "injury_status": null,
-      "adds_48h": 121448
+      "adds_48h": 207008
+    },
+    {
+      "player_id": "9754",
+      "name": "Quentin Johnston",
+      "position": "WR",
+      "team": "LAC",
+      "injury_status": null,
+      "adds_48h": 189189
+    },
+    {
+      "player_id": "12520",
+      "name": "Xavier Restrepo",
+      "position": "WR",
+      "team": "TEN",
+      "injury_status": null,
+      "adds_48h": 153276
+    },
+    {
+      "player_id": "12535",
+      "name": "Isaac TeSlaa",
+      "position": "WR",
+      "team": "DET",
+      "injury_status": null,
+      "adds_48h": 147736
     },
     {
       "player_id": "2747",
@@ -574,31 +574,7 @@
       "position": "K",
       "team": "SEA",
       "injury_status": null,
-      "adds_48h": 110340
-    },
-    {
-      "player_id": "13421",
-      "name": "Eli Raridon",
-      "position": "TE",
-      "team": "NE",
-      "injury_status": null,
-      "adds_48h": 108766
-    },
-    {
-      "player_id": "7002",
-      "name": "Juwan Johnson",
-      "position": "TE",
-      "team": "NO",
-      "injury_status": null,
-      "adds_48h": 80726
-    },
-    {
-      "player_id": "NE",
-      "name": "New England Patriots",
-      "position": "DEF",
-      "team": "NE",
-      "injury_status": null,
-      "adds_48h": 80682
+      "adds_48h": 122080
     },
     {
       "player_id": "13296",
@@ -606,7 +582,23 @@
       "position": "WR",
       "team": "MIA",
       "injury_status": null,
-      "adds_48h": 73264
+      "adds_48h": 113072
+    },
+    {
+      "player_id": "NE",
+      "name": "New England Patriots",
+      "position": "DEF",
+      "team": "NE",
+      "injury_status": null,
+      "adds_48h": 97377
+    },
+    {
+      "player_id": "7002",
+      "name": "Juwan Johnson",
+      "position": "TE",
+      "team": "NO",
+      "injury_status": null,
+      "adds_48h": 91282
     },
     {
       "player_id": "6650",
@@ -614,23 +606,15 @@
       "position": "K",
       "team": "TB",
       "injury_status": null,
-      "adds_48h": 69888
+      "adds_48h": 88696
     },
     {
-      "player_id": "LAC",
-      "name": "Los Angeles Chargers",
-      "position": "DEF",
-      "team": "LAC",
+      "player_id": "13421",
+      "name": "Eli Raridon",
+      "position": "TE",
+      "team": "NE",
       "injury_status": null,
-      "adds_48h": 66967
-    },
-    {
-      "player_id": "13424",
-      "name": "Seth McGowan",
-      "position": "RB",
-      "team": "IND",
-      "injury_status": null,
-      "adds_48h": 64880
+      "adds_48h": 87542
     },
     {
       "player_id": "11533",
@@ -638,7 +622,31 @@
       "position": "K",
       "team": "DAL",
       "injury_status": null,
-      "adds_48h": 58247
+      "adds_48h": 81291
+    },
+    {
+      "player_id": "LAC",
+      "name": "Los Angeles Chargers",
+      "position": "DEF",
+      "team": "LAC",
+      "injury_status": null,
+      "adds_48h": 73475
+    },
+    {
+      "player_id": "13424",
+      "name": "Seth McGowan",
+      "position": "RB",
+      "team": "IND",
+      "injury_status": null,
+      "adds_48h": 70392
+    },
+    {
+      "player_id": "5870",
+      "name": "Daniel Jones",
+      "position": "QB",
+      "team": "ATL",
+      "injury_status": null,
+      "adds_48h": 53600
     },
     {
       "player_id": "12482",
@@ -646,15 +654,7 @@
       "position": "WR",
       "team": "GB",
       "injury_status": null,
-      "adds_48h": 54383
-    },
-    {
-      "player_id": "13414",
-      "name": "Kaelon Black",
-      "position": "RB",
-      "team": "SF",
-      "injury_status": null,
-      "adds_48h": 51800
+      "adds_48h": 52304
     }
   ],
   "transactions": [
