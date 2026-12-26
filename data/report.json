@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T18:19:51+00:00",
+  "generated_at": "2026-12-26T17:19:09+00:00",
   "league_id": "1394777298468618240",
   "season": "2026",
   "week": 16,
@@ -32,7 +32,7 @@
         "name": "Bhayshul Tuten",
         "position": "RB",
         "team": "JAX",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "points_last_week": 13.9
       },
       {
@@ -138,7 +138,7 @@
         "name": "Bhayshul Tuten",
         "position": "RB",
         "team": "JAX",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "points_last_week": 13.9
       },
       {
@@ -223,7 +223,7 @@
         "injury_status": "IR"
       }
     ],
-    "points_this_week": 0.0
+    "points_this_week": 8.2
   },
   "opponent": {
     "roster_id": 7,
@@ -269,7 +269,7 @@
         "name": "Mike Evans",
         "position": "WR",
         "team": "SF",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "points_last_week": 15.6
       },
       {
@@ -277,7 +277,7 @@
         "name": "Kyle Pitts Sr.",
         "position": "TE",
         "team": "ATL",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "points_last_week": 17.7
       },
       {
@@ -293,7 +293,7 @@
         "name": "Kyle Monangai",
         "position": "RB",
         "team": "CHI",
-        "injury_status": null,
+        "injury_status": "Out",
         "points_last_week": 12.9
       },
       {
@@ -335,7 +335,7 @@
         "name": "Kyle Pitts Sr.",
         "position": "TE",
         "team": "ATL",
-        "injury_status": "Questionable",
+        "injury_status": null,
         "points_last_week": 17.7
       },
       {
@@ -351,7 +351,7 @@
         "name": "Mike Evans",
         "position": "WR",
         "team": "SF",
-        "injury_status": "Questionable",
+        "injury_status": "Out",
         "points_last_week": 15.6
       },
       {
@@ -367,7 +367,7 @@
         "name": "Kyle Monangai",
         "position": "RB",
         "team": "CHI",
-        "injury_status": null,
+        "injury_status": "Out",
         "points_last_week": 12.9
       },
       {
@@ -452,17 +452,25 @@
         "injury_status": "Out"
       }
     ],
-    "points_this_week": 13.0
+    "points_this_week": 32.9
   },
   "free_agents_total": 3077,
   "trending_free_agents": [
+    {
+      "player_id": "8154",
+      "name": "Brian Robinson Jr.",
+      "position": "RB",
+      "team": "ATL",
+      "injury_status": null,
+      "adds_48h": 903858
+    },
     {
       "player_id": "9225",
       "name": "Tank Bigsby",
       "position": "RB",
       "team": "PHI",
       "injury_status": null,
-      "adds_48h": 1365063
+      "adds_48h": 453285
     },
     {
       "player_id": "NO",
@@ -470,23 +478,7 @@
       "position": "DEF",
       "team": "NO",
       "injury_status": null,
-      "adds_48h": 610180
-    },
-    {
-      "player_id": "8154",
-      "name": "Brian Robinson Jr.",
-      "position": "RB",
-      "team": "ATL",
-      "injury_status": null,
-      "adds_48h": 439092
-    },
-    {
-      "player_id": "13269",
-      "name": "Fernando Mendoza",
-      "position": "QB",
-      "team": "LV",
-      "injury_status": null,
-      "adds_48h": 382568
+      "adds_48h": 331470
     },
     {
       "player_id": "12502",
@@ -494,31 +486,7 @@
       "position": "TE",
       "team": "TEN",
       "injury_status": null,
-      "adds_48h": 357210
-    },
-    {
-      "player_id": "11653",
-      "name": "Charlie Smyth",
-      "position": "K",
-      "team": "NO",
-      "injury_status": null,
-      "adds_48h": 219128
-    },
-    {
-      "player_id": "11562",
-      "name": "Spencer Rattler",
-      "position": "QB",
-      "team": "NO",
-      "injury_status": null,
-      "adds_48h": 211904
-    },
-    {
-      "player_id": "5995",
-      "name": "Justice Hill",
-      "position": "RB",
-      "team": "BAL",
-      "injury_status": null,
-      "adds_48h": 179766
+      "adds_48h": 246330
     },
     {
       "player_id": "12535",
@@ -526,15 +494,39 @@
       "position": "WR",
       "team": "DET",
       "injury_status": null,
-      "adds_48h": 159632
+      "adds_48h": 233504
     },
     {
-      "player_id": "9754",
-      "name": "Quentin Johnston",
-      "position": "WR",
-      "team": "LAC",
+      "player_id": "13269",
+      "name": "Fernando Mendoza",
+      "position": "QB",
+      "team": "LV",
       "injury_status": null,
-      "adds_48h": 108710
+      "adds_48h": 217456
+    },
+    {
+      "player_id": "11653",
+      "name": "Charlie Smyth",
+      "position": "K",
+      "team": "NO",
+      "injury_status": null,
+      "adds_48h": 174936
+    },
+    {
+      "player_id": "11562",
+      "name": "Spencer Rattler",
+      "position": "QB",
+      "team": "NO",
+      "injury_status": null,
+      "adds_48h": 139416
+    },
+    {
+      "player_id": "5995",
+      "name": "Justice Hill",
+      "position": "RB",
+      "team": "BAL",
+      "injury_status": null,
+      "adds_48h": 130977
     },
     {
       "player_id": "13296",
@@ -542,71 +534,7 @@
       "position": "WR",
       "team": "MIA",
       "injury_status": null,
-      "adds_48h": 102280
-    },
-    {
-      "player_id": "2747",
-      "name": "Jason Myers",
-      "position": "K",
-      "team": "SEA",
-      "injury_status": null,
-      "adds_48h": 86005
-    },
-    {
-      "player_id": "12511",
-      "name": "Will Howard",
-      "position": "QB",
-      "team": "PIT",
-      "injury_status": null,
-      "adds_48h": 85960
-    },
-    {
-      "player_id": "4147",
-      "name": "Samaje Perine",
-      "position": "RB",
-      "team": "CIN",
-      "injury_status": null,
-      "adds_48h": 84812
-    },
-    {
-      "player_id": "9230",
-      "name": "Tanner McKee",
-      "position": "QB",
-      "team": "PHI",
-      "injury_status": null,
-      "adds_48h": 84320
-    },
-    {
-      "player_id": "12520",
-      "name": "Xavier Restrepo",
-      "position": "WR",
-      "team": "TEN",
-      "injury_status": null,
-      "adds_48h": 77318
-    },
-    {
-      "player_id": "NE",
-      "name": "New England Patriots",
-      "position": "DEF",
-      "team": "NE",
-      "injury_status": null,
-      "adds_48h": 72653
-    },
-    {
-      "player_id": "6650",
-      "name": "Chase McLaughlin",
-      "position": "K",
-      "team": "TB",
-      "injury_status": null,
-      "adds_48h": 72592
-    },
-    {
-      "player_id": "11533",
-      "name": "Brandon Aubrey",
-      "position": "K",
-      "team": "DAL",
-      "injury_status": null,
-      "adds_48h": 68026
+      "adds_48h": 110056
     },
     {
       "player_id": "4018",
@@ -614,31 +542,87 @@
       "position": "RB",
       "team": "SEA",
       "injury_status": null,
-      "adds_48h": 63106
+      "adds_48h": 105182
     },
     {
-      "player_id": "7002",
-      "name": "Juwan Johnson",
-      "position": "TE",
-      "team": "NO",
+      "player_id": "12520",
+      "name": "Xavier Restrepo",
+      "position": "WR",
+      "team": "TEN",
       "injury_status": null,
-      "adds_48h": 50518
+      "adds_48h": 101766
     },
     {
-      "player_id": "LAC",
-      "name": "Los Angeles Chargers",
-      "position": "DEF",
+      "player_id": "9754",
+      "name": "Quentin Johnston",
+      "position": "WR",
       "team": "LAC",
       "injury_status": null,
-      "adds_48h": 46252
+      "adds_48h": 99778
     },
     {
-      "player_id": "6828",
-      "name": "A.J. Dillon",
-      "position": "RB",
-      "team": "PHI",
+      "player_id": "8119",
+      "name": "Jahan Dotson",
+      "position": "WR",
+      "team": "ATL",
       "injury_status": null,
-      "adds_48h": 43096
+      "adds_48h": 96321
+    },
+    {
+      "player_id": "4147",
+      "name": "Samaje Perine",
+      "position": "RB",
+      "team": "CIN",
+      "injury_status": null,
+      "adds_48h": 76680
+    },
+    {
+      "player_id": "12482",
+      "name": "Savion Williams",
+      "position": "WR",
+      "team": "GB",
+      "injury_status": null,
+      "adds_48h": 58821
+    },
+    {
+      "player_id": "2747",
+      "name": "Jason Myers",
+      "position": "K",
+      "team": "SEA",
+      "injury_status": null,
+      "adds_48h": 55230
+    },
+    {
+      "player_id": "6650",
+      "name": "Chase McLaughlin",
+      "position": "K",
+      "team": "TB",
+      "injury_status": null,
+      "adds_48h": 51136
+    },
+    {
+      "player_id": "NE",
+      "name": "New England Patriots",
+      "position": "DEF",
+      "team": "NE",
+      "injury_status": null,
+      "adds_48h": 49413
+    },
+    {
+      "player_id": "11533",
+      "name": "Brandon Aubrey",
+      "position": "K",
+      "team": "DAL",
+      "injury_status": null,
+      "adds_48h": 46963
+    },
+    {
+      "player_id": "12511",
+      "name": "Will Howard",
+      "position": "QB",
+      "team": "PIT",
+      "injury_status": null,
+      "adds_48h": 44925
     },
     {
       "player_id": "13424",
@@ -646,15 +630,31 @@
       "position": "RB",
       "team": "IND",
       "injury_status": null,
-      "adds_48h": 41416
+      "adds_48h": 33232
     },
     {
-      "player_id": "NYJ",
-      "name": "New York Jets",
-      "position": "DEF",
-      "team": "NYJ",
+      "player_id": "7608",
+      "name": "Khalil Herbert",
+      "position": "RB",
+      "team": "ATL",
       "injury_status": null,
-      "adds_48h": 39836
+      "adds_48h": 29988
+    },
+    {
+      "player_id": "LAC",
+      "name": "Los Angeles Chargers",
+      "position": "DEF",
+      "team": "LAC",
+      "injury_status": null,
+      "adds_48h": 29939
+    },
+    {
+      "player_id": "12787",
+      "name": "Josh Williams",
+      "position": "RB",
+      "team": "TB",
+      "injury_status": null,
+      "adds_48h": 29574
     }
   ],
   "transactions": [
